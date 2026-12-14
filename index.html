@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>CuraVault – Dein privater Dokumenten- &amp; Finanztresor, 100 % offline</title>
-  <meta name="description" content="CuraVault (v1.0.2) ist dein privater Dokumenten-, Vertrags- &amp; Beleg-Tresor – optional mit Finanzen &amp; Budgets: AES-256 lokal, 100 % offline, freie Hauptwährung (EUR, CHF, USD, GBP, …) mit Offline-Kursen, Mehrfach-PDF-Import &amp; Swiss-QR.">
+  <meta name="description" content="CuraVault (v1.0.4) auf Google Play: Dein privater Dokumenten-, Vertrags- &amp; Beleg-Tresor – optional mit Finanzen, Kreditkarten-Doppelzählungsschutz &amp; DACH-Anbieter-Erkennung. AES-256 lokal, 100 % offline.">
   <meta name="theme-color" content="#0B1120">
   <meta name="color-scheme" content="dark">
   <meta name="referrer" content="no-referrer">
@@ -28,20 +28,22 @@
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "name": "CuraVault",
-    "softwareVersion": "1.0.2",
+    "softwareVersion": "1.0.4",
     "operatingSystem": "Android",
     "applicationCategory": "FinanceApplication",
     "url": "https://curavaultapp.github.io/",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=ch.curavault.app",
+    "installUrl": "https://play.google.com/store/apps/details?id=ch.curavault.app",
     "image": "https://curavaultapp.github.io/assets/og-preview.png",
-    "description": "Privater Offline-First Dokumenten-, Vertrags- & Beleg-Tresor – optional mit Finanzen & Budgets. Lokale AES-256-Verschlüsselung, frei wählbare Hauptwährung (EUR, CHF, USD, GBP, …) mit 100 % lokalen Offline-Wechselkursen, Mehrfach-PDF-Import mit SHA-256-Duplikatschutz, On-Device OCR, Swiss-QR sowie Voll-Backup (ZIP) lokal, auf NAS (SMB/WebDAV) oder in eigener Cloud.",
+    "description": "Privater Offline-First Dokumenten-, Vertrags- & Beleg-Tresor – optional mit Finanzen, Kreditkartenabrechnungen & Budgets. Lokale AES-256-Verschlüsselung, sauberer Erststart (Währung, Komplett oder Nur Dokumenten-Tresor, tägliche Sync-Uhrzeit), CH/DACH-Anbieter-Erkennung mit Doppelzählungs-Schutz, Archiv-Mehrfachbearbeitung & offene Rechnungen, On-Device OCR, Swiss-QR sowie Voll-Backup (ZIP) lokal, auf NAS (SMB/WebDAV) oder in eigener Cloud.",
     "inLanguage": ["de", "fr", "it", "en"],
     "featureList": [
       "100 % lokaler AES-256-verschlüsselter Dokumenten-, Vertrags- und Finanztresor",
-      "Optionaler Dokumenten-Modus: Finanz- & Budgetbereich per einem Schalter in den Einstellungen ausblendbar",
+      "Sauberer Erststart: Währung, Modus „Komplett“ oder „Nur Dokumenten-Tresor“ und frei wählbare tägliche Sync-Uhrzeit direkt beim Start wählbar",
       "Frei wählbare Hauptwährung (EUR, CHF, USD, GBP, …) mit automatischer Länder-Voreinstellung und 100 % lokalen Offline-Wechselkursen",
       "Mehrfach-PDF-Import mit automatischem SHA-256-Duplikatschutz, On-Device OCR & Swiss-QR-Rechnungsscanner komplett offline",
-      "Intelligentes Lernen (Klärung & Archiv) inkl. Absender-Zusammenführung und Prüf-Ansicht für Mehrfach-Änderungen",
-      "Optionale Finanzen: Kontoauszugs-Import mit Saldo-Prüfung, Live-Suche über Transaktionen & Fixkosten, automatische IBAN-Zusammenführung sowie laufende vs. beendete Fixkosten",
+      "Archiv-Mehrfachbearbeitung & offene Rechnungen: Sammel-Bearbeitung, Rechts-Wischen zum Bezahlen, Kundennummer-Erkennung und lokales Lernen",
+      "CH/DACH-Anbieter-Erkennung & Kreditkartenabrechnungen mit automatischem Doppelzählungs-Schutz zwischen Bankkonto und Kreditkarte, Saldo-Prüfung, IBAN-Zusammenführung & Fixkosten-Erkennung",
       "Voll-Backup (ZIP) inkl. Datenbank, PDFs, eigener Kategorien & Einstellungen – direkt speicherbar (Lokal / Google Drive), teilbar (z. B. OneDrive) oder direkt auf NAS / Sync-Ziel (SMB & WebDAV)",
       "Optionale lokale On-Device-KI (SLM) ohne Netzwerk-, Terminal- oder Tool-Zugriff"
     ],
@@ -70,7 +72,7 @@
         "name": "Kann ich CuraVault auch rein als Dokumenten-Tresor ohne Finanz- & Budgetbereich nutzen?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Ja. Im optionalen Dokumenten-Modus (ab v1.0.2) blendest du den gesamten Finanz- und Budgetbereich mit einem einzigen Schalter in den Einstellungen aus. So nutzt du CuraVault als privaten, lokalen Dokumenten-, Vertrags- und Beleg-Tresor (Paperless-Alternative für Android) inkl. Mehrfach-PDF-Import mit SHA-256-Duplikatschutz und On-Device OCR."
+          "text": "Ja. Bereits beim Erststart oder jederzeit per Schalter in den Einstellungen wählst du zwischen „Komplett“ und „Nur Dokumenten-Tresor“. So nutzt du CuraVault als privaten, lokalen Dokumenten-, Vertrags- und Beleg-Tresor (Paperless-Alternative für Android) inkl. Mehrfach-PDF-Import mit SHA-256-Duplikatschutz, Archiv-Mehrfachbearbeitung und On-Device OCR."
         }
       },
       {
@@ -145,7 +147,7 @@
     <section class="hero" id="top">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <span class="eyebrow"><span class="dot" aria-hidden="true"></span><span data-i18n="hero.eyebrow">v1.0.2 (Closed Beta) · Offline-First · DACH &amp; International</span></span>
+          <span class="eyebrow"><span class="dot" aria-hidden="true"></span><span data-i18n="hero.eyebrow">v1.0.4 · Jetzt auf Google Play · Offline-First</span></span>
           <h1 data-i18n-html="hero.title">Dein privater Dokumenten- &amp; Finanztresor – <span class="accent">100 % offline.</span></h1>
           <p class="lead" data-i18n="hero.lead">Dein privater Dokumenten-, Vertrags- &amp; Beleg-Tresor – optional mit Finanz- &amp; Budgetübersicht. Frei wählbare Hauptwährung (EUR, CHF, USD, GBP, …) mit lokalen Offline-Wechselkursen, komplett verschlüsselt auf deinem Gerät.</p>
 
@@ -169,10 +171,10 @@
           </ul>
 
           <div class="cta-row">
-            <span class="btn btn-primary" role="note" aria-disabled="true">
+            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=ch.curavault.app" target="_blank" rel="noopener noreferrer">
               <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.6 2.3c-.3.2-.4.6-.4 1v17.4c0 .4.1.8.4 1l9.6-9.7-9.6-9.7zm10.5 8.8 2.7-2.7L6.3 1.8l8.8 9.3zm0 1.8-8.8 9.3 11.5-6.6-2.7-2.7zm6.3-2.3-2.6-1.5-3 3 3 3 2.6-1.5c.8-.5.8-1.6 0-3z"/></svg>
-              <span data-i18n="cta.play">Closed Beta · Bald auf Google Play</span>
-            </span>
+              <span data-i18n="cta.play">Bei Google Play laden</span>
+            </a>
             <a class="btn btn-secondary" href="#voting">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
               <span data-i18n="cta.feature">Roadmap &amp; Feature-Voting</span>
@@ -215,8 +217,8 @@
                   <div class="mock-list-title" data-i18n="mock.recent">Letzte Belege &amp; Verträge</div>
                   <div class="mock-item">
                     <div>
-                      <strong data-i18n="mock.item1">Krankenkasse · QR / PDF</strong>
-                      <span data-i18n="mock.meta1">On-Device OCR · SHA-256 geprüft</span>
+                      <strong data-i18n="mock.item1">Krankenkasse · Offen</strong>
+                      <span data-i18n="mock.meta1">Kunden-Nr. · Wischen = Bezahlt</span>
                     </div>
                     <span class="mock-val">EUR 385,00</span>
                   </div>
@@ -240,11 +242,11 @@
                 <div class="mock-view" data-mock-view="statement">
                   <div class="mock-balance">
                     <div class="mock-balance-top">
-                      <span data-i18n="mock.st.title">Finanzen (optional) · EUR / CHF</span>
-                      <span class="mock-ok" data-i18n="mock.st.verified">IBAN vereint ✓</span>
+                      <span data-i18n="mock.st.title">Finanzen &amp; Kreditkarte · EUR / CHF</span>
+                      <span class="mock-ok" data-i18n="mock.st.verified">Doppelschutz ✓</span>
                     </div>
                     <div class="mock-amount">EUR 6.842,15</div>
-                    <div class="mock-sub" data-i18n="mock.st.sub">Live-Suche · Fixkosten laufend / beendet</div>
+                    <div class="mock-sub" data-i18n="mock.st.sub">CH/DACH-Anbieter · Live-Suche · Fixkosten</div>
                   </div>
                   <div class="mock-list-title" data-i18n="mock.st.tx">Transaktionen &amp; Fixkosten</div>
                   <div class="mock-item">
@@ -274,7 +276,7 @@
                 <div class="mock-view" data-mock-view="vault">
                   <div class="mock-balance">
                     <div class="mock-balance-top">
-                      <span data-i18n="mock.v.title">Dokumenten-Modus</span>
+                      <span data-i18n="mock.v.title">Nur Dokumenten-Tresor</span>
                       <span class="mock-ok" data-i18n="mock.v.bio">Finanzen aus ✓</span>
                     </div>
                     <div class="mock-amount" data-i18n="mock.v.count">148 Dokumente</div>
@@ -284,7 +286,7 @@
                   <div class="mock-item">
                     <div>
                       <strong data-i18n="mock.v.f1">Verträge &amp; Versicherungen</strong>
-                      <span data-i18n="mock.v.f1m">Absender vereint · Volltext-OCR</span>
+                      <span data-i18n="mock.v.f1m">Sammel-Bearbeitung · Volltext-OCR</span>
                     </div>
                     <span class="mock-val">36</span>
                   </div>
@@ -322,7 +324,7 @@
     <section class="section" id="features" aria-labelledby="features-title">
       <div class="container">
         <header class="section-head reveal">
-          <span class="kicker" data-i18n="features.kicker">Funktionen · v1.0.2</span>
+          <span class="kicker" data-i18n="features.kicker">Funktionen · v1.0.4</span>
           <h2 id="features-title" data-i18n="features.title">Alles, was du brauchst. Nichts, was dich ausspioniert.</h2>
           <p data-i18n="features.lead">Nutze CuraVault rein als privaten Dokumenten-, Vertrags- und Beleg-Tresor – oder aktiviere zusätzlich die volle Finanz- &amp; Budgetübersicht. 100 % lokal.</p>
         </header>
@@ -335,33 +337,33 @@
           </article>
           <article class="card feature reveal">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h4"/></svg></div>
-            <h3><span data-i18n="f2.title">Optionaler Dokumenten-Modus</span> <span class="tag-version">v1.0.2</span></h3>
-            <p data-i18n="f2.text">Blende den gesamten Finanz- &amp; Budgetbereich mit einem Schalter in den Einstellungen aus – ideal als reiner, lokaler Dokumenten-, Vertrags- &amp; Beleg-Tresor (Paperless-Alternative für Android).</p>
+            <h3><span data-i18n="f2.title">Sauberer Erststart &amp; Dokumenten-Modus</span> <span class="tag-version">v1.0.4</span></h3>
+            <p data-i18n="f2.text">Wähle bereits beim Erststart Währung, Modus („Komplett“ oder „Nur Dokumenten-Tresor“) und deine tägliche Sync-Uhrzeit – Finanzen &amp; Budgets bleiben jederzeit per Schalter ausblendbar.</p>
           </article>
           <article class="card feature reveal">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div>
-            <h3><span data-i18n="f3.title">Freie Hauptwährung &amp; Offline-Kurse</span> <span class="tag-version">v1.0.2</span></h3>
+            <h3 data-i18n="f3.title">Freie Hauptwährung &amp; Offline-Kurse</h3>
             <p data-i18n="f3.text">Für DACH &amp; international: Frei wählbare Hauptwährung (EUR, CHF, USD, GBP, …) mit automatischer Länder-Voreinstellung und 100 % lokalen Offline-Wechselkursen für Fremdwährungs-Belege.</p>
           </article>
           <article class="card feature reveal">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 9h10M7 12h10M7 15h6"/></svg></div>
-            <h3><span data-i18n="f4.title">Mehrfach-PDF-Import, OCR &amp; Swiss-QR</span> <span class="tag-version">v1.0.2</span></h3>
+            <h3 data-i18n="f4.title">Mehrfach-PDF-Import, OCR &amp; Swiss-QR</h3>
             <p data-i18n="f4.text">Importiere mehrere PDFs gleichzeitig mit automatischem SHA-256-Duplikatschutz. On-Device OCR und Swiss-QR-Rechnungsscanner laufen komplett offline auf deinem Gerät.</p>
           </article>
           <article class="card feature reveal">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"/></svg></div>
-            <h3 data-i18n="f5.title">Intelligentes Lernen (Klärung &amp; Archiv)</h3>
-            <p data-i18n="f5.text">CuraVault lernt Absender, Händler und Kategorien lokal – inklusive Absender-Zusammenführung und übersichtlicher Prüf-Ansicht für Mehrfach-Änderungen.</p>
+            <h3><span data-i18n="f5.title">Archiv-Mehrfachbearbeitung &amp; offene Rechnungen</span> <span class="tag-version">v1.0.4</span></h3>
+            <p data-i18n="f5.text">Sammel-Bearbeitung im Archiv, Rechts-Wischen zum Bezahlen offener Rechnungen und automatische Kundennummer-Erkennung – ergänzt durch lokales Lernen und Absender-Zusammenführung.</p>
           </article>
           <article class="card feature reveal">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg></div>
-            <h3 data-i18n="f6.title">Optionale Finanzen &amp; Fixkosten</h3>
-            <p data-i18n="f6.text">Bankauszugs-Import mit Saldo-Prüfung, Live-Suche über Transaktionen &amp; Fixkosten, automatische IBAN-Zusammenführung sowie Erkennung laufender vs. beendeter Fixkosten.</p>
+            <h3><span data-i18n="f6.title">Finanzen, Kreditkarten &amp; DACH-Anbieter</span> <span class="tag-version">v1.0.4</span></h3>
+            <p data-i18n="f6.text">Bank- &amp; Kreditkartenabrechnungen mit Saldo-Prüfung, CH/DACH-Anbieter-Erkennung und automatischem Doppelzählungs-Schutz zwischen Bankkonto und Kreditkarte – plus Fixkosten-Erkennung und Live-Suche.</p>
           </article>
           <article class="card feature reveal">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></div>
             <h3 data-i18n="f7.title">Voll-Backup (ZIP) &amp; Sync-Ziele</h3>
-            <p data-i18n="f7.text">Komplettes ZIP-Backup inkl. Datenbank, PDFs, eigener Kategorien &amp; Einstellungen – direkt speicherbar (Lokal / Google Drive), teilbar (z. B. OneDrive) oder direkt auf NAS / Sync-Ziel.</p>
+            <p data-i18n="f7.text">Komplettes ZIP-Backup inkl. Datenbank, PDFs, eigener Kategorien &amp; Einstellungen – direkt speicherbar (Lokal / Google Drive), teilbar (OneDrive) oder auf NAS / Sync-Ziel zu frei wählbarer täglicher Sync-Uhrzeit.</p>
           </article>
           <article class="card feature reveal">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8v13H3V8"/><path d="M1 3h22v5H1z"/><path d="M10 12h4"/></svg></div>
@@ -411,7 +413,7 @@
               <span class="storage-badge" data-i18n="st3.badge">SMB &amp; WebDAV</span>
             </div>
             <h3 data-i18n="st3.title">Eigenes NAS / Private Cloud (Synology, QNAP, Nextcloud)</h3>
-            <p data-i18n="st3.text">Direkte Dokumenten-Synchronisation und Voll-Backups direkt auf dein eigenes NAS / Sync-Ziel (z. B. QNAP, Synology, Nextcloud) im Heimnetzwerk oder per WebDAV – ohne Drittanbieter-Cloud.</p>
+            <p data-i18n="st3.text">Direkte Dokumenten-Synchronisation zu deiner frei wählbaren täglichen Sync-Uhrzeit und Voll-Backups direkt auf dein eigenes NAS (z. B. QNAP, Synology, Nextcloud) über SMB oder WebDAV – ohne Drittanbieter-Cloud.</p>
           </article>
 
           <article class="card storage-card reveal">
@@ -438,21 +440,21 @@
           <article class="card why-card reveal">
             <span class="why-tag" data-i18n="why1.tag">Dokumenten-Modus · Kein Server</span>
             <h2 data-i18n="why1.title">Die Paperless-Alternative für Android – auf Wunsch rein als Dokumenten-Tresor</h2>
-            <p data-i18n="why1.text">Du suchst ein privates Dokumenten-, Vertrags- und Beleg-Archiv ohne NAS, Docker oder Finanz-Ballast? Blende den gesamten Finanz- &amp; Budgetbereich per einem Schalter in den Einstellungen aus und nutze CuraVault pur als lokalen Tresor.</p>
+            <p data-i18n="why1.text">Du suchst ein privates Dokumenten-, Vertrags- und Beleg-Archiv ohne NAS, Docker oder Finanz-Ballast? Wähle direkt beim Erststart (oder jederzeit in den Einstellungen) den Modus „Nur Dokumenten-Tresor“.</p>
             <ul class="why-list">
-              <li data-i18n="why1.b1">Finanz- &amp; Budgetbereich jederzeit mit einem Schalter ausblendbar</li>
+              <li data-i18n="why1.b1">Direkt beim Erststart wählbar: „Komplett“ oder „Nur Dokumenten-Tresor“</li>
               <li data-i18n="why1.b2">Kein Heimserver, kein Docker, kein VPN – On-Device OCR &amp; AES-256 lokal</li>
-              <li data-i18n="why1.b3">Voll-Backup (ZIP) lokal, in Drive/OneDrive oder direkt auf dein NAS</li>
+              <li data-i18n="why1.b3">Voll-Backup (ZIP) &amp; frei wählbare tägliche Sync-Uhrzeit (Drive, OneDrive, NAS)</li>
             </ul>
           </article>
 
           <article class="card why-card reveal">
             <span class="why-tag" data-i18n="why2.tag">100 % Offline-Import</span>
             <h2 data-i18n="why2.title">Mehrfach-PDF-Import &amp; Offline-Scan ohne Cloud-Zwang (Alternative zu Adobe Scan)</h2>
-            <p data-i18n="why2.text">Importiere beliebig viele PDFs auf einmal mit automatischem SHA-256-Duplikatschutz oder scanne Belege direkt ab. On-Device OCR, intelligentes Lernen (inkl. Absender-Zusammenführung) und Swiss-QR arbeiten vollständig offline.</p>
+            <p data-i18n="why2.text">Importiere beliebig viele PDFs auf einmal mit SHA-256-Duplikatschutz oder scanne Belege direkt ab. Archiv-Mehrfachbearbeitung, Rechts-Wischen zum Bezahlen offener Rechnungen, Kundennummer-Erkennung und Swiss-QR laufen komplett offline.</p>
             <ul class="why-list">
-              <li data-i18n="why2.b1">Mehrfach-PDF-Import mit automatischem SHA-256-Duplikatschutz</li>
-              <li data-i18n="why2.b2">Lokale OCR-Texterkennung &amp; Swiss-QR direkt auf dem Gerät</li>
+              <li data-i18n="why2.b1">Mehrfach-PDF-Import (SHA-256) &amp; Sammel-Bearbeitung im Archiv</li>
+              <li data-i18n="why2.b2">On-Device OCR, Swiss-QR, Kundennummer-Erkennung &amp; Rechts-Wischen zum Bezahlen</li>
               <li data-i18n="why2.b3">Keine Anmeldung, kein Zwangs-Abo, keine Cloud-Speicherung</li>
             </ul>
           </article>
@@ -460,10 +462,10 @@
           <article class="card why-card reveal">
             <span class="why-tag" data-i18n="why3.tag">DACH &amp; International</span>
             <h2 data-i18n="why3.title">EUR, CHF, USD &amp; mehr – Verträge, Steuern &amp; optionale Finanzen im Griff</h2>
-            <p data-i18n="why3.text">Wähle deine Hauptwährung frei (EUR, CHF, USD, GBP, …) mit automatischer Länder-Voreinstellung und 100 % lokalen Offline-Wechselkursen. Bei aktiviertem Finanzbereich helfen Live-Suche, IBAN-Zusammenführung und Fixkosten-Erkennung.</p>
+            <p data-i18n="why3.text">Wähle deine Hauptwährung frei (EUR, CHF, USD, GBP, …) mit 100 % lokalen Offline-Wechselkursen. Bei aktiviertem Finanzbereich helfen CH/DACH-Anbieter-Erkennung, Kreditkartenabrechnungen mit Doppelzählungs-Schutz und Fixkosten-Erkennung.</p>
             <ul class="why-list">
               <li data-i18n="why3.b1">Frei wählbare Hauptwährung &amp; 100 % lokale Offline-Wechselkurse</li>
-              <li data-i18n="why3.b2">Live-Suche über Transaktionen &amp; laufende vs. beendete Fixkosten</li>
+              <li data-i18n="why3.b2">CH/DACH-Anbieter-Erkennung &amp; Doppelzählungs-Schutz (Bankkonto &amp; Kreditkarte)</li>
               <li data-i18n="why3.b3">1-Klick-Steuer-ZIP- &amp; Notfall-Export ohne Vendor-Lock-in</li>
             </ul>
           </article>
@@ -477,7 +479,7 @@
         <header class="section-head reveal">
           <span class="kicker" data-i18n="voting.kicker">Roadmap &amp; Community</span>
           <h2 id="voting-title" data-i18n="voting.title">Roadmap &amp; Live-Feature-Voting</h2>
-          <p data-i18n="voting.lead">Sieh dir an, was in v1.0.2 bereits umgesetzt ist, was für v1.1 geplant ist – und stimme mit 👍 auf GitHub über kommende Features ab.</p>
+          <p data-i18n="voting.lead">Sieh dir an, was in v1.0.4 bereits umgesetzt ist, was für v1.1 geplant ist – und stimme mit 👍 auf GitHub über kommende Features ab.</p>
         </header>
 
         <div class="voting-actions">
@@ -548,11 +550,11 @@
             </details>
             <details class="faq-item">
               <summary data-i18n="faq2.q">Kann ich CuraVault auch rein als Dokumenten-Tresor ohne Finanz- &amp; Budgetbereich nutzen?</summary>
-              <p data-i18n="faq2.a">Ja. Im optionalen Dokumenten-Modus (ab v1.0.2) blendest du den gesamten Finanz- und Budgetbereich mit einem einzigen Schalter in den Einstellungen aus. So nutzt du CuraVault pur als privaten, AES-256-verschlüsselten Dokumenten-, Vertrags- und Beleg-Tresor (Paperless-Alternative für Android) – inklusive Mehrfach-PDF-Import mit SHA-256-Duplikatschutz und On-Device OCR.</p>
+              <p data-i18n="faq2.a">Ja. Bereits beim Erststart oder jederzeit mit einem Schalter in den Einstellungen wählst du zwischen „Komplett“ und „Nur Dokumenten-Tresor“. So nutzt du CuraVault pur als privaten, AES-256-verschlüsselten Dokumenten-, Vertrags- und Beleg-Tresor (Paperless-Alternative für Android) – inklusive Mehrfach-PDF-Import mit SHA-256-Duplikatschutz, Archiv-Mehrfachbearbeitung und On-Device OCR.</p>
             </details>
             <details class="faq-item">
               <summary data-i18n="faq3.q">Wie sichere ich meine Daten bei Geräteverlust (Voll-Backup, NAS, Cloud)?</summary>
-              <p data-i18n="faq3.a">Du bist nicht an ein einzelnes Gerät gebunden: Erstelle jederzeit ein Voll-Backup (ZIP) inklusive Datenbank, PDFs, eigener Kategorien und Einstellungen – direkt speicherbar (lokal oder Google Drive), teilbar (z. B. OneDrive) oder direkt auf dein NAS / Sync-Ziel (Synology, QNAP, Nextcloud über SMB/WebDAV), ganz ohne CuraVault-Zwischenserver.</p>
+              <p data-i18n="faq3.a">Du bist nicht an ein einzelnes Gerät gebunden: Erstelle jederzeit ein Voll-Backup (ZIP) inklusive Datenbank, PDFs, eigener Kategorien und Einstellungen – direkt speicherbar (lokal oder Google Drive), teilbar (z. B. OneDrive) oder mit frei wählbarer täglicher Sync-Uhrzeit direkt auf dein NAS / Sync-Ziel (Synology, QNAP, Nextcloud über SMB/WebDAV), ganz ohne CuraVault-Zwischenserver.</p>
             </details>
             <details class="faq-item">
               <summary data-i18n="faq4.q">Funktioniert CuraVault mit Synology- &amp; QNAP-NAS (SMB / WebDAV)?</summary>
@@ -599,6 +601,7 @@
           <ul>
             <li><a href="privacy.html" data-i18n="footer.privacy">Datenschutzerklärung</a></li>
             <li><a href="terms.html" data-i18n="footer.terms">Nutzungsbedingungen &amp; Impressum</a></li>
+            <li><a href="https://play.google.com/store/apps/details?id=ch.curavault.app" target="_blank" rel="noopener noreferrer" data-i18n="footer.play">Google Play Store</a></li>
             <li><a href="https://github.com/CuraVaultApp/CuraVaultApp.github.io" target="_blank" rel="noopener noreferrer" data-i18n="footer.github">GitHub-Repository</a></li>
           </ul>
         </div>
