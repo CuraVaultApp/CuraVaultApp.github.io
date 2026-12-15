@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Datenschutzerklärung – CuraVault</title>
-  <meta name="description" content="Datenschutzerklärung der App CuraVault: Offline-First, lokale AES-256-Verschlüsselung, kein Tracking, keine Server. Privacy Policy in DE, FR, IT, EN.">
+  <meta name="description" content="Datenschutzerklärung der App CuraVault (v1.0.5): Offline-First, Hardware-Keystore, optional AES-256-GCM-verschlüsselte Voll-Backups (.cvbackup), FTPES/WebDAV-TLS, kein Tracking, keine Server. Privacy Policy in DE, FR, IT, EN.">
   <meta name="theme-color" content="#0B1120">
   <meta name="color-scheme" content="dark">
   <meta name="referrer" content="no-referrer">
@@ -15,25 +15,25 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://curavaultapp.github.io/privacy.html">
   <meta property="og:title" content="Datenschutzerklärung – CuraVault">
-  <meta property="og:description" content="Offline-First, lokale AES-256-Verschlüsselung, keine Server und kein Tracking. Datenschutzerklärung für CuraVault in DE, FR, IT und EN.">
+  <meta property="og:description" content="Offline-First, Hardware-Keystore, optional AES-256-GCM (.cvbackup), Fail-Closed App-Sperre, keine Server und kein Tracking. Datenschutzerklärung für CuraVault in DE, FR, IT und EN.">
   <meta property="og:image" content="https://curavaultapp.github.io/assets/og-preview.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Datenschutzerklärung – CuraVault">
-  <meta name="twitter:description" content="Offline-First, lokale AES-256-Verschlüsselung, keine Server und kein Tracking. Datenschutzerklärung für CuraVault in DE, FR, IT und EN.">
+  <meta name="twitter:description" content="Offline-First, Hardware-Keystore, optional AES-256-GCM (.cvbackup), Fail-Closed App-Sperre, keine Server und kein Tracking. Datenschutzerklärung für CuraVault in DE, FR, IT und EN.">
   <meta name="twitter:image" content="https://curavaultapp.github.io/assets/og-preview.png">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "name": "CuraVault",
-    "softwareVersion": "1.0.4",
+    "softwareVersion": "1.0.5",
     "operatingSystem": "Android",
     "applicationCategory": "FinanceApplication",
     "url": "https://curavaultapp.github.io/",
     "downloadUrl": "https://play.google.com/store/apps/details?id=ch.cura.cura_app",
     "installUrl": "https://play.google.com/store/apps/details?id=ch.cura.cura_app",
     "image": "https://curavaultapp.github.io/assets/og-preview.png",
-    "description": "Privater Offline-First Dokumenten- und Finanztresor mit lokaler AES-256-Verschlüsselung, optionalem Dokumenten-Modus, freier Hauptwährung (EUR, CHF, USD, GBP, …) mit Offline-Kursen, On-Device OCR und Swiss-QR.",
+    "description": "Privater Offline-First Dokumenten- und Finanztresor mit Geräte-Hardware-Keystore, optional AES-256-GCM-verschlüsselten Voll-Backups (.cvbackup), offenem Notfall-Export, Nur-Dokumente-Modus, 10 freien Hauptwährungen mit Offline-Richtkursen, On-Device OCR, FTS5-Volltextsuche und Swiss-QR.",
     "inLanguage": ["de", "fr", "it", "en"]
   }
   </script>
@@ -75,23 +75,23 @@
       <article data-lang-block="de" lang="de" class="active" data-title="Datenschutzerklärung – CuraVault">
         <header class="legal-head">
           <h1>Datenschutzerklärung</h1>
-          <p class="meta">App „CuraVault“ – Android (iOS geplant) und Website curavaultapp.github.io · Stand: 28. November 2026</p>
+          <p class="meta">App „CuraVault“ (v1.0.5) – Android (iOS geplant) und Website curavaultapp.github.io · Stand: 15. Dezember 2026</p>
         </header>
 
         <div class="callout">
-          <p><strong>Kurz gesagt:</strong> CuraVault ist eine Offline-First-App. Deine Dokumente und Finanzdaten bleiben verschlüsselt auf deinem Gerät. Wir betreiben keine Server, haben keinen Zugriff auf deine Daten und verwenden in der App kein Tracking, keine Werbung und keine Analyse-Dienste.</p>
+          <p><strong>Kurz gesagt:</strong> CuraVault ist eine Offline-First-App. Deine Dokumente und Finanzdaten bleiben lokal auf deinem Gerät. Zugangsdaten, OAuth-Tokens und dein App-Lock-PIN-Hash liegen ausschliesslich verschlüsselt im Geräte-Hardware-Keystore, und Voll-Backups lassen sich optional mit AES-256-GCM schützen. Wir betreiben keine Server, haben keinen Zugriff auf deine Daten und verwenden in der App kein Tracking, keine Werbung und keine Analyse-Dienste.</p>
         </div>
 
         <nav class="toc" aria-label="Inhalt">
           <ol>
             <li><a href="#de-1">Verantwortlicher</a></li>
-            <li><a href="#de-2">Offline-First &amp; lokale Speicherung</a></li>
+            <li><a href="#de-2">Offline-First, lokale Speicherung &amp; Verschlüsselung</a></li>
             <li><a href="#de-3">Berechtigungen</a></li>
-            <li><a href="#de-4">Optionale Netzwerkzugriffe</a></li>
+            <li><a href="#de-4">Optionale Netzwerkzugriffe &amp; Transportsicherheit</a></li>
             <li><a href="#de-5">Kein Tracking, keine Weitergabe</a></li>
             <li><a href="#de-6">Website &amp; GitHub Pages</a></li>
             <li><a href="#de-7">Kontakt per E-Mail</a></li>
-            <li><a href="#de-8">Datensicherheit &amp; Löschung</a></li>
+            <li><a href="#de-8">App-Sicherheit, temporäre Dateien &amp; Löschung</a></li>
             <li><a href="#de-9">Kinder</a></li>
             <li><a href="#de-10">Deine Rechte</a></li>
             <li><a href="#de-11">Änderungen</a></li>
@@ -99,34 +99,47 @@
         </nav>
 
         <h2 id="de-1">1. Verantwortlicher</h2>
-        <p>Verantwortlich für die App CuraVault und diese Website ist der Entwickler von CuraVault mit Sitz in der Schweiz. Kontakt: <a href="mailto:curavault.app@proton.me">curavault.app@proton.me</a>.</p>
+        <p>Verantwortlich für die App CuraVault und diese Website ist:<br>
+        <strong>Jürg Geissbühler</strong>, Solechtweg 3, 3317 Limpach, Schweiz<br>
+        Support-E-Mail: <a href="mailto:curavault.app@proton.me">curavault.app@proton.me</a>.</p>
         <p>Diese Erklärung richtet sich nach dem Schweizer Bundesgesetz über den Datenschutz (revDSG) und – soweit anwendbar – nach der EU-Datenschutz-Grundverordnung (DSGVO).</p>
 
-        <h2 id="de-2">2. Offline-First &amp; lokale Speicherung</h2>
-        <p>CuraVault funktioniert ohne Benutzerkonto und ohne Internetverbindung. Sämtliche Inhalte, die du in der App erfasst oder importierst, werden ausschliesslich lokal auf deinem Gerät gespeichert, insbesondere:</p>
+        <h2 id="de-2">2. Offline-First, lokale Speicherung &amp; Verschlüsselung</h2>
+        <p>CuraVault funktioniert ohne Benutzerkonto und ohne Internetverbindung. Sämtliche Inhalte, die du in der App erfasst oder importierst, werden ausschliesslich lokal im privaten, vom Betriebssystem geschützten App-Speicher auf deinem Gerät abgelegt (zusätzlich geschützt durch die Geräteverschlüsselung des Betriebssystems), insbesondere:</p>
         <ul>
-          <li>gescannte Belege, Rechnungen, PDFs und sonstige Dokumente,</li>
-          <li>per On-Device-OCR erkannte Texte und Swiss-QR-Rechnungsdaten,</li>
-          <li>importierte Kontoauszüge, Buchungen, Kategorien, Budgets und das lokale Händler-Gedächtnis,</li>
-          <li>die App-Datenbank und Einstellungen.</li>
+          <li>gescannte oder importierte Belege, Rechnungen, Verträge und Dokumente (PDF, JPG, PNG, HEIC/HEIF),</li>
+          <li>per On-Device-OCR erkannte Texte (inkl. lokaler FTS5-Volltextsuche) und Swiss-QR-Rechnungsdaten,</li>
+          <li>importierte Kontoauszüge (CSV, CAMT.053, PDF), Buchungen, Kategorien, Budgets, Offline-Richtkurse und das lokale Händler-Gedächtnis,</li>
+          <li>die lokale SQLite-Datenbank und deine App-Einstellungen.</li>
         </ul>
-        <p>Diese Daten werden mit <strong>AES-256</strong> verschlüsselt gespeichert. Die Texterkennung (OCR) und die optionale KI-Verarbeitung laufen vollständig auf deinem Gerät. <strong>Der Entwickler hat keinen Zugriff auf diese Daten und betreibt keine Server</strong>, auf die sie übertragen würden. Es findet keine Synchronisation mit einer Cloud des Entwicklers statt.</p>
+        <h3>Klare Abgrenzung der Verschlüsselung</h3>
+        <ul>
+          <li><strong>Geräte-Hardware-Keystore (Zugangsdaten &amp; Secrets):</strong> Zugangsdaten (z. B. NAS-/WebDAV-/FTPES-Passwörter), OAuth-Tokens (Google Drive, OneDrive) sowie der App-Lock-PIN-Hash liegen ausschliesslich verschlüsselt im Geräte-Hardware-Keystore und werden <strong>niemals in SQLite oder in Backups exportiert</strong>.</li>
+          <li><strong>Voll-Backups (<code>.cvbackup</code> oder <code>.zip</code>):</strong> Beim Erstellen eines Voll-Backups wählst du frei zwischen einer mit eigenem Passwort <strong>AES-256-GCM-verschlüsselten</strong> Sicherung (<code>.cvbackup</code>, Schlüsselableitung über <strong>PBKDF2-HMAC-SHA256</strong>) oder einer <strong>unverschlüsselten Standard-ZIP-Datei</strong> (<code>.zip</code>).</li>
+          <li><strong>Offener Notfall-Export &amp; Steuer-ZIP:</strong> Der Notfall-Export (wie auch der Steuer-ZIP-Export) wird bewusst als <strong>unverschlüsselte Standard-ZIP-Datei</strong> erstellt, damit du oder von dir berechtigte Personen im Notfall langfristig auch ohne CuraVault-App direkten Zugriff auf deine Dokumente behalten.</li>
+        </ul>
+        <p>Die Texterkennung (OCR), die FTS5-Volltextsuche und die optionale lokale KI laufen vollständig auf deinem Gerät. <strong>Der Entwickler hat keinen Zugriff auf diese Daten und betreibt keine Server</strong>, auf die sie übertragen würden. Es findet keine Synchronisation mit einer Cloud des Entwicklers statt.</p>
 
         <h2 id="de-3">3. Berechtigungen</h2>
         <p>CuraVault fragt nur Berechtigungen an, die für die jeweilige Funktion nötig sind. Du kannst sie jederzeit in den Systemeinstellungen widerrufen.</p>
         <ul>
           <li><strong>Kamera:</strong> zum Scannen von Belegen, Dokumenten und Swiss-QR-Rechnungen. Die Bilder werden nur lokal verarbeitet und gespeichert.</li>
-          <li><strong>Biometrie (Fingerabdruck / Gesichtserkennung):</strong> für die lokale App-Sperre. Die Prüfung erfolgt durch das Betriebssystem; CuraVault erhält und speichert keine biometrischen Daten.</li>
-          <li><strong>Lokaler Dateizugriff:</strong> für den Import von PDF- und CSV-Dateien (z. B. Kontoauszüge) sowie für das Erstellen verschlüsselter Backups und Exporte (z. B. Steuer-ZIP, Notfall-Export) an einem von dir gewählten Speicherort.</li>
+          <li><strong>Biometrie (Fingerabdruck / Gesichtserkennung):</strong> für die lokale Fail-Closed App-Sperre. Die Prüfung erfolgt durch das Betriebssystem; CuraVault erhält und speichert keine biometrischen Daten.</li>
+          <li><strong>Lokaler Dateizugriff:</strong> für den Import von PDF-, JPG-, PNG-, HEIC/HEIF-, CSV- und CAMT.053-Dateien sowie für das Erstellen von Voll-Backups (optional AES-256-GCM-verschlüsselt als <code>.cvbackup</code> oder unverschlüsselt als <code>.zip</code>) und offenen Exporten (Steuer-ZIP, unverschlüsselter Notfall-Export) an einem von dir gewählten Speicherort.</li>
         </ul>
 
-        <h2 id="de-4">4. Optionale Netzwerkzugriffe</h2>
+        <h2 id="de-4">4. Optionale Netzwerkzugriffe &amp; Transportsicherheit</h2>
         <p>Für die Kernfunktionen benötigt CuraVault keine Internetverbindung. Nur die folgenden, ausdrücklich von dir ausgelösten Aktionen nutzen das Netzwerk:</p>
         <h3>a) Download von KI-Sprachmodellen (Beta)</h3>
         <p>Wenn du die optionale lokale KI aktivierst, kannst du ein Open-Source-Sprachmodell (z. B. <strong>Qwen 2.5</strong>) über das Content Delivery Network von <strong>Hugging Face</strong> herunterladen. Dabei wird lediglich die Modelldatei abgerufen. <strong>Es werden keine persönlichen Daten, Dokumente oder Belege übertragen.</strong> Technisch bedingt erhält Hugging Face beim Download deine IP-Adresse und übliche Verbindungsdaten (z. B. Zeitpunkt, angefragte Datei). Es gelten die Datenschutzbestimmungen von Hugging Face. <strong>Nach dem Download läuft das lokale Modell vollständig offline und isoliert in der lokalen Sandbox – es ist kein KI-Agent und besitzt weder Netzwerk-, Terminal- noch Tool-Zugriff.</strong></p>
-        <h3>b) Optionaler Sync (NAS/SMB, WebDAV, Google Drive, OneDrive)</h3>
-        <p>Wenn du freiwillig eine Synchronisation mit deinem eigenen NAS/Heimserver (über <strong>SMB</strong> oder <strong>WebDAV</strong>, z. B. Synology, QNAP, Nextcloud) oder mit deinem eigenen Cloud-Konto (<strong>Google Drive</strong> oder <strong>Microsoft OneDrive</strong>) einrichtest, kommuniziert die App direkt zwischen deinem Gerät und dem von dir gewählten Zielserver bzw. Cloud-Anbieter – <strong>ohne Umweg über CuraVault-Server</strong>. Bei Nutzung eines externen Cloud-Anbieters gelten dessen jeweilige Datenschutzbestimmungen.</p>
-        <h3>c) Freiwillige Trinkgelder (In-App-Käufe)</h3>
+        <h3>b) Optionaler Sync (NAS/SMB, WebDAV-TLS, FTPES, Google Drive, OneDrive)</h3>
+        <p>Wenn du freiwillig eine Synchronisation oder Backup-Ablage mit deinem eigenen NAS/Heimserver (z. B. Synology, QNAP, Nextcloud) oder mit deinem eigenen Cloud-Konto (<strong>Google Drive</strong> oder <strong>Microsoft OneDrive</strong>) einrichtest, kommuniziert die App direkt zwischen deinem Gerät und dem von dir gewählten Zielserver bzw. Cloud-Anbieter – <strong>ohne Umweg über CuraVault-Server</strong>. Bei Nutzung eines externen Cloud-Anbieters gelten dessen jeweilige Datenschutzbestimmungen.</p>
+        <ul>
+          <li><strong>FTPES statt Klartext-FTP:</strong> Für FTP-Verbindungen nutzt CuraVault ausschliesslich TLS-verschlüsseltes <strong>FTPES (explizites TLS über Port 21)</strong> oder <strong>implizites FTPS (Port 990)</strong>; unverschlüsseltes Klartext-FTP wird nicht verwendet.</li>
+          <li><strong>WebDAV-TLS:</strong> Für öffentliche WebDAV-Server gilt eine strenge TLS-Zertifikatsprüfung. Selbstsignierte Zertifikate werden ausschliesslich für lokale Netzwerke oder nach deinem expliziten Opt-in akzeptiert.</li>
+          <li><strong>Schutz der Zugangsdaten:</strong> Deine NAS-/WebDAV-/FTPES-Passwörter und OAuth-Tokens liegen ausschliesslich verschlüsselt im Geräte-Hardware-Keystore und werden niemals in SQLite oder Backups exportiert.</li>
+        </ul>
+        <h3>c) Freiwillige Trinkgelder (In-App-Käufe / Tip Jar)</h3>
         <p>Optional kannst du die Entwicklung mit einem Trinkgeld unterstützen. Die Zahlung wird vollständig über <strong>Google Play</strong> (bzw. künftig den Apple App Store) abgewickelt. Zahlungsdaten werden ausschliesslich von diesen Anbietern verarbeitet; es gelten deren Datenschutzbestimmungen. Der Entwickler erhält keine Zahlungs- oder Kartendaten, sondern nur die anonyme Bestätigung des Kaufs.</p>
 
         <h2 id="de-5">5. Kein Tracking, keine Werbung, keine Weitergabe</h2>
@@ -148,8 +161,14 @@
         <h2 id="de-7">7. Kontakt per E-Mail</h2>
         <p>Wenn du uns per E-Mail kontaktierst, verwenden wir deine E-Mail-Adresse und den Inhalt deiner Nachricht ausschliesslich zur Bearbeitung deiner Anfrage. Die E-Mails werden über Proton Mail (Proton AG, Schweiz) verarbeitet. Bitte sende uns keine sensiblen Dokumente oder Finanzdaten.</p>
 
-        <h2 id="de-8">8. Datensicherheit &amp; Löschung</h2>
-        <p>Da deine Daten nur auf deinem Gerät liegen, hast du die volle Kontrolle darüber. Du kannst einzelne Einträge in der App löschen oder alle Daten entfernen, indem du die App-Daten löschst oder die App deinstallierst. Bitte beachte: Ohne eigenes Backup sind gelöschte Daten oder ein vergessenes Passwort nicht wiederherstellbar – der Entwickler kann deine Daten nicht entschlüsseln. Für die sichere Aufbewahrung von Backups und Exporten bist du selbst verantwortlich.</p>
+        <h2 id="de-8">8. App-Sicherheit, temporäre Dateien &amp; Löschung</h2>
+        <ul>
+          <li><strong>Fail-Closed App-Sperre:</strong> Wenn die App-Sperre (Biometrie oder PIN) aktiv ist, arbeitet sie nach dem Fail-Closed-Prinzip – bei Abbruch, Fehler oder gesperrtem Zustand bleibt der Zugriff konsequent verweigert. Der PIN-Hash liegt ausschliesslich im Geräte-Hardware-Keystore.</li>
+          <li><strong>Privacy-Curtain:</strong> Sobald CuraVault in den Hintergrund wechselt, schützt ein automatischer dunkler Sichtschutz im App-Wechsler deine Dokumente und Finanzdaten vor ungewollten Vorschaubildern.</li>
+          <li><strong>Stummgeschaltete Release-Logs:</strong> In Release-Versionen der App sind Diagnose- und Debug-Ausgaben stummgeschaltet, sodass keine sensiblen Dokument-, Finanz- oder Zugangsdaten in Systemprotokolle gelangen.</li>
+          <li><strong>Bereinigung temporärer Export-Dateien:</strong> Temporäre Dateien, die beim Erstellen von Backups oder Exporten entstehen, werden unmittelbar nach Abschluss des Exports sowie zusätzlich automatisch beim App-Start bereinigt.</li>
+        </ul>
+        <p>Da deine Daten nur auf deinem Gerät liegen, hast du die volle Kontrolle darüber. Du kannst einzelne Einträge in der App löschen oder alle Daten entfernen, indem du die App-Daten löschst oder die App deinstallierst. Bitte beachte: Ohne eigenes Backup sind gelöschte Daten oder ein vergessenes Passwort eines AES-256-GCM-verschlüsselten <code>.cvbackup</code>-Archivs nicht wiederherstellbar – der Entwickler kann deine Daten nicht entschlüsseln. Für die sichere Aufbewahrung deiner Backups – insbesondere unverschlüsselter <code>.zip</code>-Backups und offener Notfall-Exporte – bist du selbst verantwortlich.</p>
 
         <h2 id="de-9">9. Kinder</h2>
         <p>CuraVault richtet sich nicht an Kinder unter 13 Jahren und erhebt wissentlich keine Daten von Kindern.</p>
@@ -165,23 +184,23 @@
       <article data-lang-block="fr" lang="fr" data-title="Politique de confidentialité – CuraVault">
         <header class="legal-head">
           <h1>Politique de confidentialité</h1>
-          <p class="meta">Application « CuraVault » – Android (iOS prévu) et site curavaultapp.github.io · Version du 28 novembre 2026</p>
+          <p class="meta">Application « CuraVault » (v1.0.5) – Android (iOS prévu) et site curavaultapp.github.io · Version du 15 décembre 2026</p>
         </header>
 
         <div class="callout">
-          <p><strong>En bref :</strong> CuraVault est une application « offline-first ». Tes documents et données financières restent chiffrés sur ton appareil. Nous n'exploitons aucun serveur, n'avons aucun accès à tes données et n'utilisons dans l'application ni pistage, ni publicité, ni service d'analyse.</p>
+          <p><strong>En bref :</strong> CuraVault est une application « offline-first ». Tes documents et données financières restent en local sur ton appareil. Tes identifiants, jetons OAuth et le hash du code PIN sont chiffrés exclusivement dans le keystore matériel de l'appareil, et les sauvegardes complètes peuvent être protégées en option par AES-256-GCM. Nous n'exploitons aucun serveur, n'avons aucun accès à tes données et n'utilisons dans l'application ni pistage, ni publicité, ni service d'analyse.</p>
         </div>
 
         <nav class="toc" aria-label="Sommaire">
           <ol>
             <li><a href="#fr-1">Responsable</a></li>
-            <li><a href="#fr-2">Offline-first &amp; stockage local</a></li>
+            <li><a href="#fr-2">Offline-first, stockage local &amp; chiffrement</a></li>
             <li><a href="#fr-3">Autorisations</a></li>
-            <li><a href="#fr-4">Accès réseau optionnels</a></li>
+            <li><a href="#fr-4">Accès réseau optionnels &amp; sécurité du transport</a></li>
             <li><a href="#fr-5">Aucun pistage ni partage</a></li>
             <li><a href="#fr-6">Site web &amp; GitHub Pages</a></li>
             <li><a href="#fr-7">Contact par e-mail</a></li>
-            <li><a href="#fr-8">Sécurité &amp; suppression</a></li>
+            <li><a href="#fr-8">Sécurité de l'app, fichiers temporaires &amp; suppression</a></li>
             <li><a href="#fr-9">Enfants</a></li>
             <li><a href="#fr-10">Tes droits</a></li>
             <li><a href="#fr-11">Modifications</a></li>
@@ -189,34 +208,47 @@
         </nav>
 
         <h2 id="fr-1">1. Responsable</h2>
-        <p>Le responsable de l'application CuraVault et de ce site est le développeur de CuraVault, établi en Suisse. Contact : <a href="mailto:curavault.app@proton.me">curavault.app@proton.me</a>.</p>
+        <p>Le responsable de l'application CuraVault et de ce site est :<br>
+        <strong>Jürg Geissbühler</strong>, Solechtweg 3, 3317 Limpach, Suisse<br>
+        E-mail (support) : <a href="mailto:curavault.app@proton.me">curavault.app@proton.me</a>.</p>
         <p>La présente politique se fonde sur la loi fédérale suisse sur la protection des données (nLPD) et, dans la mesure où il est applicable, sur le Règlement général sur la protection des données de l'UE (RGPD).</p>
 
-        <h2 id="fr-2">2. Offline-first &amp; stockage local</h2>
-        <p>CuraVault fonctionne sans compte utilisateur et sans connexion Internet. Tous les contenus que tu saisis ou importes dans l'application sont stockés exclusivement en local sur ton appareil, notamment :</p>
+        <h2 id="fr-2">2. Offline-first, stockage local &amp; chiffrement</h2>
+        <p>CuraVault fonctionne sans compte utilisateur et sans connexion Internet. Tous les contenus que tu saisis ou importes dans l'application sont stockés exclusivement en local dans l'espace privé de l'application protégé par le système d'exploitation (et par le chiffrement de l'appareil), notamment :</p>
         <ul>
-          <li>justificatifs numérisés, factures, PDF et autres documents,</li>
-          <li>textes reconnus par OCR sur l'appareil et données de QR-factures suisses,</li>
-          <li>relevés bancaires importés, transactions, catégories, budgets et mémoire locale des commerçants,</li>
-          <li>la base de données et les réglages de l'application.</li>
+          <li>justificatifs, factures, contrats et documents numérisés ou importés (PDF, JPG, PNG, HEIC/HEIF),</li>
+          <li>textes reconnus par OCR sur l'appareil (y compris l'index de recherche plein texte FTS5) et données de QR-factures suisses,</li>
+          <li>relevés bancaires importés (CSV, CAMT.053, PDF), transactions, catégories, budgets, taux indicatifs hors ligne et mémoire locale des commerçants,</li>
+          <li>la base de données SQLite locale et tes réglages.</li>
         </ul>
-        <p>Ces données sont stockées chiffrées en <strong>AES-256</strong>. La reconnaissance de texte (OCR) et le traitement optionnel par IA s'exécutent entièrement sur ton appareil. <strong>Le développeur n'a aucun accès à ces données et n'exploite aucun serveur</strong> vers lequel elles seraient transférées. Aucune synchronisation avec un cloud du développeur n'a lieu.</p>
+        <h3>Délimitation claire du chiffrement</h3>
+        <ul>
+          <li><strong>Keystore matériel de l'appareil (identifiants &amp; secrets) :</strong> les identifiants (p. ex. mots de passe NAS/WebDAV/FTPES), jetons OAuth (Google Drive, OneDrive) ainsi que le hash du code PIN de verrouillage sont stockés exclusivement sous forme chiffrée dans le keystore matériel de l'appareil et ne sont <strong>jamais exportés dans SQLite ni dans les sauvegardes</strong>.</li>
+          <li><strong>Sauvegardes complètes (<code>.cvbackup</code> ou <code>.zip</code>) :</strong> lors d'une sauvegarde complète, tu choisis librement entre une archive <strong>chiffrée AES-256-GCM</strong> avec ton propre mot de passe (<code>.cvbackup</code>, dérivation de clé <strong>PBKDF2-HMAC-SHA256</strong>) ou un <strong>fichier ZIP standard non chiffré</strong> (<code>.zip</code>).</li>
+          <li><strong>Export d'urgence ouvert &amp; ZIP fiscal :</strong> l'export d'urgence (tout comme le ZIP fiscal) est volontairement un <strong>fichier ZIP standard non chiffré</strong>, afin de garantir un accès durable à tes documents en cas d'urgence sans dépendre de l'application CuraVault.</li>
+        </ul>
+        <p>La reconnaissance de texte (OCR), la recherche plein texte FTS5 et le traitement optionnel par IA locale s'exécutent entièrement sur ton appareil. <strong>Le développeur n'a aucun accès à ces données et n'exploite aucun serveur</strong> vers lequel elles seraient transférées. Aucune synchronisation avec un cloud du développeur n'a lieu.</p>
 
         <h2 id="fr-3">3. Autorisations</h2>
         <p>CuraVault ne demande que les autorisations nécessaires à chaque fonction. Tu peux les révoquer à tout moment dans les réglages du système.</p>
         <ul>
           <li><strong>Caméra :</strong> pour numériser justificatifs, documents et QR-factures suisses. Les images sont traitées et stockées uniquement en local.</li>
-          <li><strong>Biométrie (empreinte digitale / reconnaissance faciale) :</strong> pour le verrouillage local de l'application. La vérification est effectuée par le système d'exploitation ; CuraVault ne reçoit ni ne stocke aucune donnée biométrique.</li>
-          <li><strong>Accès local aux fichiers :</strong> pour importer des fichiers PDF et CSV (p. ex. relevés bancaires) et pour créer des sauvegardes et exports chiffrés (p. ex. ZIP fiscal, export d'urgence) à l'emplacement de ton choix.</li>
+          <li><strong>Biométrie (empreinte digitale / reconnaissance faciale) :</strong> pour le verrouillage local fail-closed de l'application. La vérification est effectuée par le système d'exploitation ; CuraVault ne reçoit ni ne stocke aucune donnée biométrique.</li>
+          <li><strong>Accès local aux fichiers :</strong> pour importer des fichiers PDF, JPG, PNG, HEIC/HEIF, CSV et CAMT.053 ainsi que pour créer des sauvegardes complètes (chiffrées AES-256-GCM en <code>.cvbackup</code> en option ou non chiffrées en <code>.zip</code>) et des exports ouverts (ZIP fiscal, export d'urgence non chiffré) à l'emplacement de ton choix.</li>
         </ul>
 
-        <h2 id="fr-4">4. Accès réseau optionnels</h2>
+        <h2 id="fr-4">4. Accès réseau optionnels &amp; sécurité du transport</h2>
         <p>Les fonctions principales de CuraVault ne nécessitent aucune connexion Internet. Seules les actions suivantes, déclenchées expressément par toi, utilisent le réseau :</p>
         <h3>a) Téléchargement de modèles de langage IA (bêta)</h3>
         <p>Si tu actives l'IA locale optionnelle, tu peux télécharger un modèle de langage open source (p. ex. <strong>Qwen 2.5</strong>) via le réseau de diffusion de contenu de <strong>Hugging Face</strong>. Seul le fichier du modèle est récupéré. <strong>Aucune donnée personnelle, aucun document ni justificatif n'est transmis.</strong> Pour des raisons techniques, Hugging Face reçoit ton adresse IP et les données de connexion usuelles (p. ex. heure, fichier demandé). La politique de confidentialité de Hugging Face s'applique. <strong>Après le téléchargement, le modèle local fonctionne entièrement hors ligne et isolé dans la sandbox locale – ce n'est pas un agent IA et il ne possède aucun accès réseau, terminal ni outil.</strong></p>
-        <h3>b) Synchronisation optionnelle (NAS/SMB, WebDAV, Google Drive, OneDrive)</h3>
-        <p>Si tu configures volontairement une synchronisation avec ton propre NAS/serveur domestique (via <strong>SMB</strong> ou <strong>WebDAV</strong>, p. ex. Synology, QNAP, Nextcloud) ou avec ton propre compte cloud (<strong>Google Drive</strong> ou <strong>Microsoft OneDrive</strong>), l'application communique directement entre ton appareil et le serveur ou fournisseur cloud choisi – <strong>sans passer par des serveurs CuraVault</strong>. En cas d'utilisation d'un fournisseur cloud externe, sa propre politique de confidentialité s'applique.</p>
-        <h3>c) Pourboires volontaires (achats intégrés)</h3>
+        <h3>b) Synchronisation optionnelle (NAS/SMB, WebDAV-TLS, FTPES, Google Drive, OneDrive)</h3>
+        <p>Si tu configures volontairement une synchronisation ou une sauvegarde vers ton propre NAS/serveur domestique (p. ex. Synology, QNAP, Nextcloud) ou vers ton propre compte cloud (<strong>Google Drive</strong> ou <strong>Microsoft OneDrive</strong>), l'application communique directement entre ton appareil et le serveur ou fournisseur cloud choisi – <strong>sans passer par des serveurs CuraVault</strong>. En cas d'utilisation d'un fournisseur cloud externe, sa propre politique de confidentialité s'applique.</p>
+        <ul>
+          <li><strong>FTPES au lieu du FTP en clair :</strong> pour les connexions FTP, CuraVault utilise exclusivement <strong>FTPES (TLS explicite sur le port 21)</strong> ou <strong>FTPS implicite (port 990)</strong> ; le FTP en clair non chiffré n'est pas utilisé.</li>
+          <li><strong>WebDAV-TLS :</strong> une vérification stricte des certificats TLS s'applique aux serveurs WebDAV publics. Les certificats auto-signés ne sont acceptés que sur les réseaux locaux ou après opt-in explicite de ta part.</li>
+          <li><strong>Protection des identifiants :</strong> tes mots de passe NAS/WebDAV/FTPES et jetons OAuth restent chiffrés dans le keystore matériel de l'appareil et ne sont jamais exportés dans SQLite ni dans les sauvegardes.</li>
+        </ul>
+        <h3>c) Pourboires volontaires (achats intégrés / Tip Jar)</h3>
         <p>Tu peux soutenir le développement par un pourboire facultatif. Le paiement est entièrement traité par <strong>Google Play</strong> (ou, à l'avenir, l'Apple App Store). Les données de paiement sont traitées exclusivement par ces fournisseurs, selon leurs politiques de confidentialité. Le développeur ne reçoit aucune donnée de paiement ou de carte, seulement la confirmation anonyme de l'achat.</p>
 
         <h2 id="fr-5">5. Aucun pistage, aucune publicité, aucun partage</h2>
@@ -238,8 +270,14 @@
         <h2 id="fr-7">7. Contact par e-mail</h2>
         <p>Si tu nous contactes par e-mail, nous utilisons ton adresse e-mail et le contenu de ton message uniquement pour traiter ta demande. Les e-mails sont traités via Proton Mail (Proton AG, Suisse). Merci de ne pas nous envoyer de documents sensibles ou de données financières.</p>
 
-        <h2 id="fr-8">8. Sécurité des données &amp; suppression</h2>
-        <p>Tes données se trouvant uniquement sur ton appareil, tu en gardes le contrôle total. Tu peux supprimer des entrées dans l'application ou effacer toutes les données en supprimant les données de l'application ou en la désinstallant. Attention : sans sauvegarde personnelle, les données supprimées ou un mot de passe oublié ne peuvent pas être récupérés – le développeur ne peut pas déchiffrer tes données. Tu es responsable de la conservation sûre de tes sauvegardes et exports.</p>
+        <h2 id="fr-8">8. Sécurité de l'app, fichiers temporaires &amp; suppression</h2>
+        <ul>
+          <li><strong>Verrouillage d'application fail-closed :</strong> lorsque le verrouillage (biométrie ou code PIN) est activé, il fonctionne selon le principe fail-closed – en cas d'échec, d'annulation ou d'état verrouillé, l'accès reste strictement bloqué. Le hash du PIN reste uniquement dans le keystore matériel.</li>
+          <li><strong>Privacy-Curtain (écran de confidentialité) :</strong> dès que CuraVault passe en arrière-plan, un voile sombre automatique masque l'aperçu de tes documents et finances dans le sélecteur d'applications.</li>
+          <li><strong>Journaux de release réduits au silence :</strong> dans les versions release, les journaux de débogage et de diagnostic sont désactivés afin qu'aucune donnée sensible (documents, finances ou identifiants) n'apparaisse dans les logs système.</li>
+          <li><strong>Nettoyage des fichiers temporaires d'export :</strong> les fichiers temporaires générés lors des sauvegardes ou exports sont automatiquement supprimés immédiatement après l'export ainsi qu'au démarrage de l'application.</li>
+        </ul>
+        <p>Tes données se trouvant uniquement sur ton appareil, tu en gardes le contrôle total. Tu peux supprimer des entrées dans l'application ou effacer toutes les données en supprimant les données de l'application ou en la désinstallant. Attention : sans sauvegarde personnelle, les données supprimées ou un mot de passe oublié pour une archive <code>.cvbackup</code> chiffrée AES-256-GCM ne peuvent pas être récupérés – le développeur ne peut pas déchiffrer tes données. Tu es responsable de la conservation sûre de tes sauvegardes, en particulier des archives <code>.zip</code> non chiffrées et des exports d'urgence ouverts.</p>
 
         <h2 id="fr-9">9. Enfants</h2>
         <p>CuraVault ne s'adresse pas aux enfants de moins de 13 ans et ne collecte sciemment aucune donnée concernant des enfants.</p>
@@ -255,23 +293,23 @@
       <article data-lang-block="it" lang="it" data-title="Informativa sulla privacy – CuraVault">
         <header class="legal-head">
           <h1>Informativa sulla privacy</h1>
-          <p class="meta">App «CuraVault» – Android (iOS previsto) e sito curavaultapp.github.io · Versione del 28 novembre 2026</p>
+          <p class="meta">App «CuraVault» (v1.0.5) – Android (iOS previsto) e sito curavaultapp.github.io · Versione del 15 dicembre 2026</p>
         </header>
 
         <div class="callout">
-          <p><strong>In breve:</strong> CuraVault è un'app «offline-first». I tuoi documenti e dati finanziari restano crittografati sul tuo dispositivo. Non gestiamo server, non abbiamo accesso ai tuoi dati e nell'app non utilizziamo tracciamento, pubblicità o servizi di analisi.</p>
+          <p><strong>In breve:</strong> CuraVault è un'app «offline-first». I tuoi documenti e dati finanziari restano in locale sul tuo dispositivo. Credenziali, token OAuth e l'hash del PIN di blocco sono crittografati esclusivamente nel keystore hardware del dispositivo, e i backup completi possono essere protetti opzionalmente con AES-256-GCM. Non gestiamo server, non abbiamo accesso ai tuoi dati e nell'app non utilizziamo tracciamento, pubblicità o servizi di analisi.</p>
         </div>
 
         <nav class="toc" aria-label="Indice">
           <ol>
             <li><a href="#it-1">Titolare</a></li>
-            <li><a href="#it-2">Offline-first &amp; archiviazione locale</a></li>
+            <li><a href="#it-2">Offline-first, archiviazione locale &amp; crittografia</a></li>
             <li><a href="#it-3">Autorizzazioni</a></li>
-            <li><a href="#it-4">Accessi di rete opzionali</a></li>
+            <li><a href="#it-4">Accessi di rete opzionali &amp; sicurezza del trasporto</a></li>
             <li><a href="#it-5">Nessun tracciamento né condivisione</a></li>
             <li><a href="#it-6">Sito web &amp; GitHub Pages</a></li>
             <li><a href="#it-7">Contatto via e-mail</a></li>
-            <li><a href="#it-8">Sicurezza &amp; cancellazione</a></li>
+            <li><a href="#it-8">Sicurezza dell'app, file temporanei &amp; cancellazione</a></li>
             <li><a href="#it-9">Minori</a></li>
             <li><a href="#it-10">I tuoi diritti</a></li>
             <li><a href="#it-11">Modifiche</a></li>
@@ -279,34 +317,47 @@
         </nav>
 
         <h2 id="it-1">1. Titolare</h2>
-        <p>Titolare dell'app CuraVault e di questo sito è lo sviluppatore di CuraVault, con sede in Svizzera. Contatto: <a href="mailto:curavault.app@proton.me">curavault.app@proton.me</a>.</p>
+        <p>Titolare dell'app CuraVault e di questo sito è:<br>
+        <strong>Jürg Geissbühler</strong>, Solechtweg 3, 3317 Limpach, Svizzera<br>
+        E-mail (supporto): <a href="mailto:curavault.app@proton.me">curavault.app@proton.me</a>.</p>
         <p>La presente informativa si basa sulla Legge federale svizzera sulla protezione dei dati (nLPD) e, nella misura applicabile, sul Regolamento generale sulla protezione dei dati dell'UE (GDPR).</p>
 
-        <h2 id="it-2">2. Offline-first &amp; archiviazione locale</h2>
-        <p>CuraVault funziona senza account utente e senza connessione Internet. Tutti i contenuti che inserisci o importi nell'app vengono salvati esclusivamente in locale sul tuo dispositivo, in particolare:</p>
+        <h2 id="it-2">2. Offline-first, archiviazione locale &amp; crittografia</h2>
+        <p>CuraVault funziona senza account utente e senza connessione Internet. Tutti i contenuti che inserisci o importi nell'app vengono salvati esclusivamente in locale nello spazio privato dell'app protetto dal sistema operativo (e ulteriormente protetto dalla crittografia del dispositivo), in particolare:</p>
         <ul>
-          <li>ricevute scansionate, fatture, PDF e altri documenti,</li>
-          <li>testi riconosciuti tramite OCR sul dispositivo e dati delle QR-fatture svizzere,</li>
-          <li>estratti conto importati, movimenti, categorie, budget e memoria locale degli esercenti,</li>
-          <li>il database e le impostazioni dell'app.</li>
+          <li>ricevute, fatture, contratti e documenti scansionati o importati (PDF, JPG, PNG, HEIC/HEIF),</li>
+          <li>testi riconosciuti tramite OCR sul dispositivo (incluso l'indice di ricerca full-text FTS5) e dati delle QR-fatture svizzere,</li>
+          <li>estratti conto importati (CSV, CAMT.053, PDF), movimenti, categorie, budget, tassi indicativi offline e memoria locale degli esercenti,</li>
+          <li>il database SQLite locale e le impostazioni dell'app.</li>
         </ul>
-        <p>Questi dati vengono salvati crittografati con <strong>AES-256</strong>. Il riconoscimento del testo (OCR) e l'elaborazione IA opzionale avvengono interamente sul tuo dispositivo. <strong>Lo sviluppatore non ha accesso a questi dati e non gestisce server</strong> verso cui verrebbero trasferiti. Non avviene alcuna sincronizzazione con un cloud dello sviluppatore.</p>
+        <h3>Chiara distinzione della crittografia</h3>
+        <ul>
+          <li><strong>Keystore hardware del dispositivo (credenziali &amp; segreti):</strong> le credenziali (ad es. password NAS/WebDAV/FTPES), i token OAuth (Google Drive, OneDrive) e l'hash del PIN di blocco dell'app risiedono esclusivamente in forma crittografata nel keystore hardware del dispositivo e non vengono <strong>mai esportati in SQLite né nei backup</strong>.</li>
+          <li><strong>Backup completi (<code>.cvbackup</code> o <code>.zip</code>):</strong> al momento del backup completo puoi scegliere tra un archivio <strong>crittografato AES-256-GCM</strong> con la tua password (<code>.cvbackup</code>, derivazione chiave <strong>PBKDF2-HMAC-SHA256</strong>) oppure un <strong>file ZIP standard non crittografato</strong> (<code>.zip</code>).</li>
+          <li><strong>Export di emergenza aperto &amp; ZIP fiscale:</strong> l'export di emergenza (così come lo ZIP fiscale) è volutamente un <strong>file ZIP standard non crittografato</strong>, così da assicurare un accesso duraturo ai tuoi documenti in caso di emergenza anche senza l'app CuraVault.</li>
+        </ul>
+        <p>Il riconoscimento del testo (OCR), la ricerca full-text FTS5 e l'elaborazione IA locale opzionale avvengono interamente sul tuo dispositivo. <strong>Lo sviluppatore non ha accesso a questi dati e non gestisce server</strong> verso cui verrebbero trasferiti. Non avviene alcuna sincronizzazione con un cloud dello sviluppatore.</p>
 
         <h2 id="it-3">3. Autorizzazioni</h2>
         <p>CuraVault richiede solo le autorizzazioni necessarie per ciascuna funzione. Puoi revocarle in qualsiasi momento nelle impostazioni di sistema.</p>
         <ul>
           <li><strong>Fotocamera:</strong> per scansionare ricevute, documenti e QR-fatture svizzere. Le immagini vengono elaborate e salvate solo in locale.</li>
-          <li><strong>Biometria (impronta digitale / riconoscimento facciale):</strong> per il blocco locale dell'app. La verifica è effettuata dal sistema operativo; CuraVault non riceve né salva dati biometrici.</li>
-          <li><strong>Accesso locale ai file:</strong> per importare file PDF e CSV (ad es. estratti conto) e per creare backup ed esportazioni crittografati (ad es. ZIP fiscale, export di emergenza) nella posizione da te scelta.</li>
+          <li><strong>Biometria (impronta digitale / riconoscimento facciale):</strong> per il blocco locale fail-closed dell'app. La verifica è effettuata dal sistema operativo; CuraVault non riceve né salva dati biometrici.</li>
+          <li><strong>Accesso locale ai file:</strong> per importare file PDF, JPG, PNG, HEIC/HEIF, CSV e CAMT.053 nonché per creare backup completi (opzionalmente crittografati AES-256-GCM come <code>.cvbackup</code> oppure non crittografati come <code>.zip</code>) ed esportazioni aperte (ZIP fiscale, export di emergenza non crittografato) nella posizione da te scelta.</li>
         </ul>
 
-        <h2 id="it-4">4. Accessi di rete opzionali</h2>
+        <h2 id="it-4">4. Accessi di rete opzionali &amp; sicurezza del trasporto</h2>
         <p>Le funzioni principali di CuraVault non richiedono una connessione Internet. Solo le seguenti azioni, avviate espressamente da te, utilizzano la rete:</p>
         <h3>a) Download di modelli linguistici IA (beta)</h3>
         <p>Se attivi l'IA locale opzionale, puoi scaricare un modello linguistico open source (ad es. <strong>Qwen 2.5</strong>) tramite la rete di distribuzione dei contenuti di <strong>Hugging Face</strong>. Viene scaricato soltanto il file del modello. <strong>Non vengono trasmessi dati personali, documenti o ricevute.</strong> Per motivi tecnici, Hugging Face riceve il tuo indirizzo IP e i consueti dati di connessione (ad es. orario, file richiesto). Si applica l'informativa sulla privacy di Hugging Face. <strong>Dopo il download, il modello locale funziona completamente offline e isolato nella sandbox locale – non è un agente IA e non possiede accesso alla rete, al terminale né a strumenti esterni.</strong></p>
-        <h3>b) Sincronizzazione opzionale (NAS/SMB, WebDAV, Google Drive, OneDrive)</h3>
-        <p>Se configuri volontariamente una sincronizzazione con il tuo NAS/server domestico (tramite <strong>SMB</strong> o <strong>WebDAV</strong>, ad es. Synology, QNAP, Nextcloud) o con il tuo account cloud (<strong>Google Drive</strong> o <strong>Microsoft OneDrive</strong>), l'app comunica direttamente tra il tuo dispositivo e il server o provider cloud scelto – <strong>senza passare da server CuraVault</strong>. In caso di utilizzo di un provider cloud esterno si applica la relativa informativa sulla privacy.</p>
-        <h3>c) Mance volontarie (acquisti in-app)</h3>
+        <h3>b) Sincronizzazione opzionale (NAS/SMB, WebDAV-TLS, FTPES, Google Drive, OneDrive)</h3>
+        <p>Se configuri volontariamente una sincronizzazione o un salvataggio verso il tuo NAS/server domestico (ad es. Synology, QNAP, Nextcloud) o verso il tuo account cloud (<strong>Google Drive</strong> o <strong>Microsoft OneDrive</strong>), l'app comunica direttamente tra il tuo dispositivo e il server o provider cloud scelto – <strong>senza passare da server CuraVault</strong>. In caso di utilizzo di un provider cloud esterno si applica la relativa informativa sulla privacy.</p>
+        <ul>
+          <li><strong>FTPES invece del FTP in chiaro:</strong> per le connessioni FTP, CuraVault utilizza esclusivamente <strong>FTPES (TLS esplicito sulla porta 21)</strong> o <strong>FTPS implicito (porta 990)</strong>; il FTP in chiaro non crittografato non viene utilizzato.</li>
+          <li><strong>WebDAV-TLS:</strong> per i server WebDAV pubblici vige una verifica rigorosa dei certificati TLS. I certificati autofirmati sono accettati esclusivamente su reti locali o previa attivazione esplicita (opt-in).</li>
+          <li><strong>Protezione delle credenziali:</strong> le password NAS/WebDAV/FTPES e i token OAuth restano crittografati nel keystore hardware del dispositivo e non vengono mai esportati in SQLite né nei backup.</li>
+        </ul>
+        <h3>c) Mance volontarie (acquisti in-app / Tip Jar)</h3>
         <p>Puoi sostenere lo sviluppo con una mancia facoltativa. Il pagamento è gestito interamente da <strong>Google Play</strong> (o, in futuro, dall'Apple App Store). I dati di pagamento sono trattati esclusivamente da questi fornitori, secondo le loro informative sulla privacy. Lo sviluppatore non riceve dati di pagamento o della carta, ma solo la conferma anonima dell'acquisto.</p>
 
         <h2 id="it-5">5. Nessun tracciamento, nessuna pubblicità, nessuna condivisione</h2>
@@ -328,8 +379,14 @@
         <h2 id="it-7">7. Contatto via e-mail</h2>
         <p>Se ci contatti via e-mail, utilizziamo il tuo indirizzo e il contenuto del messaggio esclusivamente per gestire la tua richiesta. Le e-mail sono trattate tramite Proton Mail (Proton AG, Svizzera). Ti preghiamo di non inviarci documenti sensibili o dati finanziari.</p>
 
-        <h2 id="it-8">8. Sicurezza dei dati &amp; cancellazione</h2>
-        <p>Poiché i tuoi dati si trovano solo sul tuo dispositivo, ne mantieni il pieno controllo. Puoi eliminare singole voci nell'app oppure rimuovere tutti i dati cancellando i dati dell'app o disinstallandola. Attenzione: senza un backup personale, i dati eliminati o una password dimenticata non possono essere recuperati – lo sviluppatore non può decrittografare i tuoi dati. Sei responsabile della conservazione sicura di backup ed esportazioni.</p>
+        <h2 id="it-8">8. Sicurezza dell'app, file temporanei &amp; cancellazione</h2>
+        <ul>
+          <li><strong>Blocco app fail-closed:</strong> quando il blocco dell'app (biometria o PIN) è attivo, opera secondo il principio fail-closed – in caso di errore, annullamento o stato bloccato l'accesso rimane rigorosamente negato. L'hash del PIN risiede esclusivamente nel keystore hardware.</li>
+          <li><strong>Privacy-Curtain:</strong> non appena CuraVault passa in background, una schermata scura automatica protegge l'anteprima di documenti e dati finanziari nel selettore delle app.</li>
+          <li><strong>Log di release silenziati:</strong> nelle versioni release i log di debug e diagnostica sono silenziati affinché nessun dato sensibile (documenti, finanze o credenziali) finisca nei registri di sistema.</li>
+          <li><strong>Pulizia dei file temporanei di esportazione:</strong> i file temporanei generati durante backup o esportazioni vengono eliminati automaticamente subito dopo l'esportazione e inoltre all'avvio dell'app.</li>
+        </ul>
+        <p>Poiché i tuoi dati si trovano solo sul tuo dispositivo, ne mantieni il pieno controllo. Puoi eliminare singole voci nell'app oppure rimuovere tutti i dati cancellando i dati dell'app o disinstallandola. Attenzione: senza un backup personale, i dati eliminati o una password dimenticata di un archivio <code>.cvbackup</code> crittografato AES-256-GCM non possono essere recuperati – lo sviluppatore non può decrittografare i tuoi dati. Sei responsabile della conservazione sicura dei tuoi backup, in particolare degli archivi <code>.zip</code> non crittografati e degli export di emergenza aperti.</p>
 
         <h2 id="it-9">9. Minori</h2>
         <p>CuraVault non è destinata a minori di 13 anni e non raccoglie consapevolmente dati di minori.</p>
@@ -345,23 +402,23 @@
       <article data-lang-block="en" lang="en" data-title="Privacy Policy – CuraVault">
         <header class="legal-head">
           <h1>Privacy Policy</h1>
-          <p class="meta">“CuraVault” app – Android (iOS planned) and website curavaultapp.github.io · Last updated: 28 November 2026</p>
+          <p class="meta">“CuraVault” app (v1.0.5) – Android (iOS planned) and website curavaultapp.github.io · Last updated: 15 December 2026</p>
         </header>
 
         <div class="callout">
-          <p><strong>In short:</strong> CuraVault is an offline-first app. Your documents and financial data stay encrypted on your device. We don't run any servers, have no access to your data, and use no tracking, no advertising and no analytics services in the app.</p>
+          <p><strong>In short:</strong> CuraVault is an offline-first app. Your documents and financial data stay locally on your device. Credentials, OAuth tokens and your app-lock PIN hash are stored exclusively encrypted in the device hardware keystore, and full backups can optionally be protected with AES-256-GCM. We don't run any servers, have no access to your data, and use no tracking, no advertising and no analytics services in the app.</p>
         </div>
 
         <nav class="toc" aria-label="Contents">
           <ol>
             <li><a href="#en-1">Controller</a></li>
-            <li><a href="#en-2">Offline-first &amp; local storage</a></li>
+            <li><a href="#en-2">Offline-first, local storage &amp; encryption</a></li>
             <li><a href="#en-3">Permissions</a></li>
-            <li><a href="#en-4">Optional network access</a></li>
+            <li><a href="#en-4">Optional network access &amp; transport security</a></li>
             <li><a href="#en-5">No tracking, no sharing</a></li>
             <li><a href="#en-6">Website &amp; GitHub Pages</a></li>
             <li><a href="#en-7">Contact by email</a></li>
-            <li><a href="#en-8">Security &amp; deletion</a></li>
+            <li><a href="#en-8">App security, temporary files &amp; deletion</a></li>
             <li><a href="#en-9">Children</a></li>
             <li><a href="#en-10">Your rights</a></li>
             <li><a href="#en-11">Changes</a></li>
@@ -369,34 +426,47 @@
         </nav>
 
         <h2 id="en-1">1. Controller</h2>
-        <p>The controller for the CuraVault app and this website is the developer of CuraVault, based in Switzerland. Contact: <a href="mailto:curavault.app@proton.me">curavault.app@proton.me</a>.</p>
+        <p>The controller for the CuraVault app and this website is:<br>
+        <strong>Jürg Geissbühler</strong>, Solechtweg 3, 3317 Limpach, Switzerland<br>
+        Support email: <a href="mailto:curavault.app@proton.me">curavault.app@proton.me</a>.</p>
         <p>This policy is based on the Swiss Federal Act on Data Protection (revFADP) and, where applicable, the EU General Data Protection Regulation (GDPR).</p>
 
-        <h2 id="en-2">2. Offline-first &amp; local storage</h2>
-        <p>CuraVault works without a user account and without an internet connection. All content you capture or import in the app is stored exclusively on your device, in particular:</p>
+        <h2 id="en-2">2. Offline-first, local storage &amp; encryption</h2>
+        <p>CuraVault works without a user account and without an internet connection. All content you capture or import in the app is stored exclusively locally in the private app storage protected by the operating system (and protected by device-level encryption), in particular:</p>
         <ul>
-          <li>scanned receipts, bills, PDFs and other documents,</li>
-          <li>text recognised by on-device OCR and Swiss QR bill data,</li>
-          <li>imported bank statements, transactions, categories, budgets and the local merchant memory,</li>
-          <li>the app database and settings.</li>
+          <li>scanned or imported receipts, bills, contracts and documents (PDF, JPG, PNG, HEIC/HEIF),</li>
+          <li>text recognised by on-device OCR (including the local FTS5 full-text search index) and Swiss QR bill data,</li>
+          <li>imported bank statements (CSV, CAMT.053, PDF), transactions, categories, budgets, offline reference exchange rates and the local merchant memory,</li>
+          <li>the local SQLite database and app settings.</li>
         </ul>
-        <p>This data is stored encrypted with <strong>AES-256</strong>. Text recognition (OCR) and optional AI processing run entirely on your device. <strong>The developer has no access to this data and operates no servers</strong> to which it could be transferred. There is no synchronisation with any developer cloud.</p>
+        <h3>Clear encryption boundaries</h3>
+        <ul>
+          <li><strong>Device hardware keystore (credentials &amp; secrets):</strong> credentials (such as NAS/WebDAV/FTPES passwords), OAuth tokens (Google Drive, OneDrive) and the app-lock PIN hash are stored exclusively encrypted in the device hardware keystore and are <strong>never exported into SQLite or backups</strong>.</li>
+          <li><strong>Full backups (<code>.cvbackup</code> or <code>.zip</code>):</strong> when creating a full backup, you can choose between a password-protected <strong>AES-256-GCM encrypted</strong> archive (<code>.cvbackup</code>, key derivation via <strong>PBKDF2-HMAC-SHA256</strong>) or an <strong>unencrypted standard ZIP file</strong> (<code>.zip</code>).</li>
+          <li><strong>Open emergency export &amp; tax ZIP:</strong> the emergency export (as well as the tax ZIP export) is intentionally created as an <strong>unencrypted standard ZIP file</strong> to ensure long-term emergency access to your documents without needing the CuraVault app.</li>
+        </ul>
+        <p>Text recognition (OCR), FTS5 full-text search and optional local AI processing run entirely on your device. <strong>The developer has no access to this data and operates no servers</strong> to which it could be transferred. There is no synchronisation with any developer cloud.</p>
 
         <h2 id="en-3">3. Permissions</h2>
         <p>CuraVault only requests permissions required for the respective feature. You can revoke them at any time in your system settings.</p>
         <ul>
           <li><strong>Camera:</strong> to scan receipts, documents and Swiss QR bills. Images are processed and stored locally only.</li>
-          <li><strong>Biometrics (fingerprint / face recognition):</strong> for the local app lock. Verification is performed by the operating system; CuraVault neither receives nor stores any biometric data.</li>
-          <li><strong>Local file access:</strong> to import PDF and CSV files (e.g. bank statements) and to create encrypted backups and exports (e.g. tax ZIP, emergency export) at a location of your choice.</li>
+          <li><strong>Biometrics (fingerprint / face recognition):</strong> for the local fail-closed app lock. Verification is performed by the operating system; CuraVault neither receives nor stores any biometric data.</li>
+          <li><strong>Local file access:</strong> to import PDF, JPG, PNG, HEIC/HEIF, CSV and CAMT.053 files and to create full backups (optionally AES-256-GCM encrypted as <code>.cvbackup</code> or unencrypted as <code>.zip</code>) and open exports (tax ZIP, unencrypted emergency export) at a location of your choice.</li>
         </ul>
 
-        <h2 id="en-4">4. Optional network access</h2>
+        <h2 id="en-4">4. Optional network access &amp; transport security</h2>
         <p>CuraVault's core features do not require an internet connection. Only the following actions, explicitly triggered by you, use the network:</p>
         <h3>a) Downloading AI language models (beta)</h3>
         <p>If you enable the optional local AI, you can download an open-source language model (e.g. <strong>Qwen 2.5</strong>) via the <strong>Hugging Face</strong> content delivery network. Only the model file is retrieved. <strong>No personal data, documents or receipts are transmitted.</strong> For technical reasons, Hugging Face receives your IP address and standard connection data (e.g. time, requested file) during the download. Hugging Face's privacy policy applies. <strong>After the download, the local model runs completely offline and isolated inside the local sandbox – it is not an AI agent and has no network, terminal or tool access.</strong></p>
-        <h3>b) Optional sync (NAS/SMB, WebDAV, Google Drive, OneDrive)</h3>
-        <p>If you voluntarily configure synchronisation with your own NAS/home server (via <strong>SMB</strong> or <strong>WebDAV</strong>, e.g. Synology, QNAP, Nextcloud) or with your own cloud account (<strong>Google Drive</strong> or <strong>Microsoft OneDrive</strong>), the app communicates directly between your device and your chosen target server or cloud provider – <strong>without routing through CuraVault servers</strong>. When using an external cloud provider, that provider's privacy policy applies.</p>
-        <h3>c) Voluntary tips (in-app purchases)</h3>
+        <h3>b) Optional sync (NAS/SMB, WebDAV-TLS, FTPES, Google Drive, OneDrive)</h3>
+        <p>If you voluntarily configure synchronisation or backup storage with your own NAS/home server (e.g. Synology, QNAP, Nextcloud) or with your own cloud account (<strong>Google Drive</strong> or <strong>Microsoft OneDrive</strong>), the app communicates directly between your device and your chosen target server or cloud provider – <strong>without routing through CuraVault servers</strong>. When using an external cloud provider, that provider's privacy policy applies.</p>
+        <ul>
+          <li><strong>FTPES instead of plaintext FTP:</strong> for FTP connections, CuraVault exclusively uses TLS-encrypted <strong>FTPES (explicit TLS on port 21)</strong> or <strong>implicit FTPS (port 990)</strong>; unencrypted plaintext FTP is not used.</li>
+          <li><strong>WebDAV-TLS:</strong> strict TLS certificate validation applies to public WebDAV servers. Self-signed certificates are accepted only for local networks or via explicit opt-in.</li>
+          <li><strong>Credential protection:</strong> your NAS/WebDAV/FTPES passwords and OAuth tokens remain encrypted in the device hardware keystore and are never exported to SQLite or backups.</li>
+        </ul>
+        <h3>c) Voluntary tips (in-app purchases / Tip Jar)</h3>
         <p>You can optionally support development with a tip. Payment is handled entirely by <strong>Google Play</strong> (or, in the future, the Apple App Store). Payment data is processed exclusively by these providers in accordance with their privacy policies. The developer receives no payment or card data, only an anonymous purchase confirmation.</p>
 
         <h2 id="en-5">5. No tracking, no advertising, no sharing</h2>
@@ -418,8 +488,14 @@
         <h2 id="en-7">7. Contact by email</h2>
         <p>If you contact us by email, we use your email address and the content of your message solely to handle your request. Emails are processed via Proton Mail (Proton AG, Switzerland). Please do not send us sensitive documents or financial data.</p>
 
-        <h2 id="en-8">8. Data security &amp; deletion</h2>
-        <p>As your data is stored only on your device, you remain in full control. You can delete individual entries in the app or remove all data by clearing the app data or uninstalling the app. Please note: without your own backup, deleted data or a forgotten password cannot be recovered – the developer cannot decrypt your data. You are responsible for keeping your backups and exports safe.</p>
+        <h2 id="en-8">8. App security, temporary files &amp; deletion</h2>
+        <ul>
+          <li><strong>Fail-closed app lock:</strong> when the app lock (biometrics or PIN) is enabled, it operates fail-closed – on cancellation, error or locked state, access remains strictly denied. The PIN hash is stored exclusively in the device hardware keystore.</li>
+          <li><strong>Privacy curtain:</strong> as soon as CuraVault moves to the background, an automatic dark privacy curtain hides your documents and financial data from previews in the app switcher.</li>
+          <li><strong>Silenced release logs:</strong> in release builds, debug and diagnostic logs are silenced so that no sensitive document, financial or credential data is written to system logs.</li>
+          <li><strong>Temporary export file cleanup:</strong> temporary files created during backups or exports are automatically deleted immediately after export and additionally on app startup.</li>
+        </ul>
+        <p>As your data is stored only on your device, you remain in full control. You can delete individual entries in the app or remove all data by clearing the app data or uninstalling the app. Please note: without your own backup, deleted data or a forgotten password for an AES-256-GCM encrypted <code>.cvbackup</code> archive cannot be recovered – the developer cannot decrypt your data. You are responsible for keeping your backups safe, especially unencrypted <code>.zip</code> backups and open emergency exports.</p>
 
         <h2 id="en-9">9. Children</h2>
         <p>CuraVault is not directed at children under 13 and does not knowingly collect data from children.</p>

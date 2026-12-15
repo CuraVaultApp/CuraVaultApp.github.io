@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Nutzungsbedingungen &amp; Impressum – CuraVault</title>
-  <meta name="description" content="Nutzungsbedingungen nach Schweizer Recht (OR) und Impressum für CuraVault (Android, iOS geplant) in DE, FR, IT und EN.">
+  <meta name="description" content="Nutzungsbedingungen nach Schweizer Recht (OR) und Impressum für CuraVault v1.0.5 (Android, iOS geplant) in DE, FR, IT und EN.">
   <meta name="theme-color" content="#0B1120">
   <meta name="color-scheme" content="dark">
   <meta name="referrer" content="no-referrer">
@@ -15,11 +15,11 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://curavaultapp.github.io/terms.html">
   <meta property="og:title" content="Nutzungsbedingungen &amp; Impressum – CuraVault">
-  <meta property="og:description" content="Nutzungsbedingungen nach Schweizer Recht (OR) und Impressum für die Offline-First-App CuraVault.">
+  <meta property="og:description" content="Nutzungsbedingungen nach Schweizer Recht (OR) und Impressum für die Offline-First-App CuraVault (v1.0.5).">
   <meta property="og:image" content="https://curavaultapp.github.io/assets/og-preview.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Nutzungsbedingungen &amp; Impressum – CuraVault">
-  <meta name="twitter:description" content="Nutzungsbedingungen nach Schweizer Recht (OR) und Impressum für die Offline-First-App CuraVault.">
+  <meta name="twitter:description" content="Nutzungsbedingungen nach Schweizer Recht (OR) und Impressum für die Offline-First-App CuraVault (v1.0.5).">
   <meta name="twitter:image" content="https://curavaultapp.github.io/assets/og-preview.png">
 </head>
 <body data-page="terms">
@@ -59,7 +59,7 @@
       <article data-lang-block="de" lang="de" class="active" data-title="Nutzungsbedingungen &amp; Impressum – CuraVault">
         <header class="legal-head">
           <h1>Nutzungsbedingungen &amp; Impressum</h1>
-          <p class="meta">App „CuraVault“ – Android (iOS geplant) und Website curavaultapp.github.io · Stand: 24. November 2026</p>
+          <p class="meta">App „CuraVault“ (v1.0.5) – Android (iOS geplant) und Website curavaultapp.github.io · Stand: 15. Dezember 2026</p>
         </header>
 
         <div class="callout">
@@ -67,17 +67,17 @@
         </div>
 
         <h2 id="de-t1">1. Geltungsbereich &amp; Charakter der App</h2>
-        <p>Diese Nutzungsbedingungen regeln die Nutzung der mobilen Anwendung <strong>CuraVault</strong> und der zugehörigen Website. CuraVault ist ein lokales Software-Werkzeug zur privaten Organisation von Belegen, Dokumenten und Finanzübersichten. Es werden keine Cloud-Konten, keine Treuhand- oder Steuerberatung und keine Bankdienstleistungen durch den Entwickler angeboten.</p>
+        <p>Diese Nutzungsbedingungen regeln die Nutzung der mobilen Anwendung <strong>CuraVault</strong> und der zugehörigen Website. CuraVault ist ein lokales Software-Werkzeug zur privaten Organisation von Belegen, Dokumenten und optionalen Finanzübersichten. Es werden keine Cloud-Konten, keine Treuhand- oder Steuerberatung und keine Bankdienstleistungen durch den Entwickler angeboten.</p>
 
-        <h2 id="de-t2">2. Eigenverantwortung für Backups, PIN &amp; Passwort</h2>
-        <p>Da CuraVault nach dem Offline-First-Prinzip arbeitet und deine Daten lokal mit AES-256 verschlüsselt, hat der Entwickler keinen Zugriff auf deine Daten, Schlüssel, PINs oder Passwörter. <strong>Eine Wiederherstellung verlorener Daten oder vergessener Zugangsdaten durch den Entwickler ist technisch ausgeschlossen.</strong></p>
-        <p>Du bist allein verantwortlich für regelmässige Sicherungen deiner Daten (z. B. mittels verschlüsseltem lokalem Backup, Export auf ein eigenes NAS über SMB/WebDAV oder Synchronisation in deine eigene Cloud) sowie für die sichere Aufbewahrung deiner PIN bzw. deines Passworts.</p>
+        <h2 id="de-t2">2. Eigenverantwortung für Backups, Sicherheit, PIN &amp; Passwort</h2>
+        <p>CuraVault arbeitet nach dem Offline-First-Prinzip ohne Entwickler-Server. Zugangsdaten (z. B. NAS-/WebDAV-/FTPES-Passwörter), OAuth-Tokens sowie der App-Lock-PIN-Hash liegen ausschliesslich verschlüsselt im Geräte-Hardware-Keystore und werden niemals in SQLite oder Backups exportiert. Zusätzlich schützen die lokale <strong>Fail-Closed App-Sperre</strong>, der automatische <strong>Privacy-Curtain</strong> im App-Wechsler sowie stummgeschaltete Release-Logs deine Privatsphäre auf dem Gerät. <strong>Eine Wiederherstellung verlorener Daten, vergessener PINs oder vergessener Backup-Passwörter durch den Entwickler ist technisch ausgeschlossen.</strong></p>
+        <p>Für Voll-Backups stehen dir optional passwortgeschützte, <strong>AES-256-GCM-verschlüsselte</strong> Sicherungen (<code>.cvbackup</code>, Schlüsselableitung über PBKDF2-HMAC-SHA256) oder unverschlüsselte Standard-ZIP-Archive (<code>.zip</code>) zur Verfügung. Der offene Notfall-Export (wie auch der Steuer-ZIP-Export) ist bewusst eine <strong>unverschlüsselte Standard-ZIP-Datei</strong> als langfristiger Notfallzugang ohne App. Temporäre Export-Dateien werden unmittelbar nach dem Export bzw. beim App-Start automatisch bereinigt. Du bist allein verantwortlich für regelmässige Sicherungen deiner Daten sowie für die sichere Aufbewahrung deiner PIN, deiner <code>.cvbackup</code>-Passwörter und insbesondere unverschlüsselter <code>.zip</code>-Backups und Notfall-Exporte.</p>
 
         <h2 id="de-t3">3. Automatische Erkennung (OCR, Swiss-QR, lokale KI) ohne Gewähr</h2>
-        <p>Automatisch ausgelesene Daten aus On-Device-OCR, Swiss-QR-Codes, Kontoauszug-Importen oder der optionalen lokalen KI (Beta) dienen ausschliesslich als <strong>Hilfsmittel</strong> und erfolgen ohne Gewähr auf Vollständigkeit oder Richtigkeit. <strong>Massgebend bleibt stets der Originalbeleg bzw. der offizielle Kontoauszug.</strong> Insbesondere vor Zahlungen, Garantieansprüchen oder Steuererklärungen sind Beträge, Daten und Kategorien eigenständig zu prüfen. Die gesetzlichen Aufbewahrungspflichten bleiben unberührt.</p>
+        <p>Automatisch ausgelesene Daten aus On-Device-OCR, Swiss-QR-Codes, Kontoauszug-Importen (CSV, CAMT.053, PDF) oder der optionalen lokalen KI (Beta) sowie offline hinterlegte Wechselkurs-Richtkurse dienen ausschliesslich als <strong>Hilfsmittel</strong> und erfolgen ohne Gewähr auf Vollständigkeit, Aktualität oder Richtigkeit. <strong>Massgebend bleibt stets der Originalbeleg bzw. der offizielle Kontoauszug.</strong> Insbesondere vor Zahlungen, Garantieansprüchen oder Steuererklärungen sind Beträge, Daten und Kategorien eigenständig zu prüfen. Die gesetzlichen Aufbewahrungspflichten bleiben unberührt.</p>
 
-        <h2 id="de-t4">4. Optionale Drittanbieter-Dienste</h2>
-        <p>Wenn du optionale Funktionen wie die Synchronisation mit Google Drive, Microsoft OneDrive, einem eigenen WebDAV-/NAS-Server, den Modell-Download über Hugging Face oder freiwillige Trinkgelder über Google Play nutzt, gelten zusätzlich die jeweiligen Bedingungen dieser Anbieter. Der Entwickler haftet nicht für Verfügbarkeit oder Dienste von Drittanbietern.</p>
+        <h2 id="de-t4">4. Optionale Drittanbieter-Dienste &amp; Sync-Verbindungen</h2>
+        <p>Wenn du optionale Funktionen wie die Synchronisation oder Backup-Ablage mit Google Drive, Microsoft OneDrive oder deinem eigenen NAS/Server (über SMB, <strong>WebDAV-TLS</strong> oder <strong>FTPES</strong> – explizites TLS Port 21 / implizites FTPS Port 990; kein Klartext-FTP), den Modell-Download über Hugging Face oder freiwillige Trinkgelder (Tip Jar) über Google Play nutzt, gelten zusätzlich die jeweiligen Bedingungen dieser Anbieter. Bei WebDAV gilt eine strenge TLS-Zertifikatsprüfung für öffentliche Server; selbstsignierte Zertifikate werden nur für lokale Netzwerke oder nach deinem expliziten Opt-in akzeptiert und liegen in deiner eigenen Verantwortung. Der Entwickler haftet nicht für Verfügbarkeit, Konfiguration oder Dienste von Drittanbietern oder eigenen Servern.</p>
 
         <h2 id="de-t5">5. Gewährleistung &amp; Haftungsbeschränkung (Art. 100 OR)</h2>
         <p>Die App wird „wie besehen“ („as is“) bereitgestellt. Soweit gesetzlich zulässig, wird jegliche Haftung für direkte oder indirekte Schäden, Folgeschäden, entgangenen Gewinn oder Datenverlust ausgeschlossen. <strong>Die Haftung des Entwicklers ist im Rahmen von Art. 100 des Schweizerischen Obligationenrechts (OR) auf Vorsatz und grobe Fahrlässigkeit beschränkt.</strong> Zwingende gesetzliche Haftungsbestimmungen bleiben vorbehalten.</p>
@@ -86,17 +86,19 @@
         <p>Es gilt ausschliesslich materielles <strong>Schweizer Recht</strong> unter Ausschluss des Kollisionsrechts. Wir können diese Nutzungsbedingungen bei Weiterentwicklung der App oder geänderten rechtlichen Anforderungen anpassen; die jeweils aktuelle Fassung ist unter <a href="https://curavaultapp.github.io/terms.html">https://curavaultapp.github.io/terms.html</a> abrufbar.</p>
 
         <h2 id="de-imp">7. Impressum</h2>
-        <p><strong>Verantwortlich:</strong> CuraVault / Projektkontakt Schweiz<br>
-        <strong>E-Mail:</strong> <a href="mailto:curavault.app@proton.me">curavault.app@proton.me</a><br>
+        <p><strong>Verantwortlich (gemäss Art. 3 Abs. 1 lit. s UWG):</strong><br>
+        Jürg Geissbühler<br>
+        Solechtweg 3<br>
+        3317 Limpach, Schweiz<br>
+        <strong>E-Mail (Support):</strong> <a href="mailto:curavault.app@proton.me">curavault.app@proton.me</a><br>
         <strong>Website:</strong> <a href="https://curavaultapp.github.io/">https://curavaultapp.github.io/</a></p>
-        <!-- TODO: Bei kommerzieller Monetarisierung hier vollständigen Namen / Firma und Postadresse in der Schweiz gemäss Art. 3 Abs. 1 lit. s UWG ergänzen. -->
       </article>
 
       <!-- ===================================================== FRANÇAIS -->
       <article data-lang-block="fr" lang="fr" data-title="Conditions d'utilisation &amp; Mentions légales – CuraVault">
         <header class="legal-head">
           <h1>Conditions d'utilisation &amp; Mentions légales</h1>
-          <p class="meta">Application « CuraVault » – Android (iOS prévu) et site curavaultapp.github.io · Version du 24 novembre 2026</p>
+          <p class="meta">Application « CuraVault » (v1.0.5) – Android (iOS prévu) et site curavaultapp.github.io · Version du 15 décembre 2026</p>
         </header>
 
         <div class="callout">
@@ -104,17 +106,17 @@
         </div>
 
         <h2 id="fr-t1">1. Champ d'application &amp; nature de l'application</h2>
-        <p>Les présentes conditions régissent l'utilisation de l'application mobile <strong>CuraVault</strong> et du site web associé. CuraVault est un outil logiciel local destiné à l'organisation privée de justificatifs, documents et aperçus financiers. Le développeur ne fournit aucun compte cloud, aucun conseil fiscal ou fiduciaire et aucun service bancaire.</p>
+        <p>Les présentes conditions régissent l'utilisation de l'application mobile <strong>CuraVault</strong> et du site web associé. CuraVault est un outil logiciel local destiné à l'organisation privée de justificatifs, documents et aperçus financiers optionnels. Le développeur ne fournit aucun compte cloud, aucun conseil fiscal ou fiduciaire et aucun service bancaire.</p>
 
-        <h2 id="fr-t2">2. Responsabilité des sauvegardes, du PIN &amp; du mot de passe</h2>
-        <p>CuraVault fonctionnant selon le principe « offline-first » avec chiffrement local AES-256, le développeur n'a aucun accès à tes données, clés, codes PIN ou mots de passe. <strong>Toute récupération de données perdues ou d'identifiants oubliés par le développeur est techniquement impossible.</strong></p>
-        <p>Tu es seul responsable de la réalisation régulière de sauvegardes (p. ex. sauvegarde locale chiffrée, export sur ton propre NAS via SMB/WebDAV ou synchronisation vers ton propre cloud) ainsi que de la conservation sûre de ton PIN ou mot de passe.</p>
+        <h2 id="fr-t2">2. Responsabilité des sauvegardes, sécurité, PIN &amp; mot de passe</h2>
+        <p>CuraVault fonctionne selon le principe « offline-first » sans serveur du développeur. Les identifiants (p. ex. mots de passe NAS/WebDAV/FTPES), jetons OAuth ainsi que le hash du code PIN de verrouillage sont stockés exclusivement sous forme chiffrée dans le keystore matériel de l'appareil et ne sont jamais exportés dans SQLite ni dans les sauvegardes. De plus, le <strong>verrouillage d'application fail-closed</strong>, le <strong>Privacy-Curtain</strong> automatique dans le sélecteur d'applications et les journaux de release réduits au silence protègent ta confidentialité sur l'appareil. <strong>Toute récupération de données perdues, de codes PIN oubliés ou de mots de passe de sauvegarde oubliés par le développeur est techniquement impossible.</strong></p>
+        <p>Pour tes sauvegardes complètes, tu disposes au choix d'archives protégées par mot de passe et <strong>chiffrées AES-256-GCM</strong> (<code>.cvbackup</code>, dérivation de clé PBKDF2-HMAC-SHA256) ou d'archives ZIP standard non chiffrées (<code>.zip</code>). L'export d'urgence ouvert (tout comme le ZIP fiscal) est volontairement un <strong>fichier ZIP standard non chiffré</strong> afin de garantir un accès d'urgence durable sans application. Les fichiers temporaires d'export sont supprimés automatiquement immédiatement après l'export ainsi qu'au démarrage de l'application. Tu es seul responsable de la réalisation régulière de sauvegardes ainsi que de la conservation sûre de ton PIN, de tes mots de passe <code>.cvbackup</code> et, en particulier, des sauvegardes <code>.zip</code> non chiffrées et des exports d'urgence.</p>
 
         <h2 id="fr-t3">3. Reconnaissance automatique (OCR, QR suisse, IA locale) sans garantie</h2>
-        <p>Les données extraites automatiquement par OCR sur l'appareil, QR-facture suisse, import de relevés bancaires ou l'IA locale optionnelle (bêta) servent uniquement d'<strong>aide</strong> et sont fournies sans garantie d'exhaustivité ni d'exactitude. <strong>Le justificatif original ou le relevé bancaire officiel fait toujours foi.</strong> Avant tout paiement, recours en garantie ou déclaration d'impôts, il t'appartient de vérifier montants, dates et catégories. Les obligations légales de conservation demeurent réservées.</p>
+        <p>Les données extraites automatiquement par OCR sur l'appareil, QR-facture suisse, import de relevés bancaires (CSV, CAMT.053, PDF) ou l'IA locale optionnelle (bêta), ainsi que les taux de change indicatifs hors ligne, servent uniquement d'<strong>aide</strong> et sont fournies sans garantie d'exhaustivité, d'actualité ni d'exactitude. <strong>Le justificatif original ou le relevé bancaire officiel fait toujours foi.</strong> Avant tout paiement, recours en garantie ou déclaration d'impôts, il t'appartient de vérifier montants, dates et catégories. Les obligations légales de conservation demeurent réservées.</p>
 
-        <h2 id="fr-t4">4. Services tiers optionnels</h2>
-        <p>Si tu utilises des fonctions optionnelles telles que la synchronisation avec Google Drive, Microsoft OneDrive, un serveur NAS/WebDAV personnel, le téléchargement de modèles via Hugging Face ou les pourboires volontaires via Google Play, les conditions respectives de ces prestataires s'appliquent en complément. Le développeur ne répond pas de la disponibilité ni des services de tiers.</p>
+        <h2 id="fr-t4">4. Services tiers optionnels &amp; connexions de synchronisation</h2>
+        <p>Si tu utilises des fonctions optionnelles telles que la synchronisation ou l'enregistrement de sauvegardes avec Google Drive, Microsoft OneDrive ou ton propre NAS/serveur (via SMB, <strong>WebDAV-TLS</strong> ou <strong>FTPES</strong> – TLS explicite port 21 / FTPS implicite port 990 ; aucun FTP en clair), le téléchargement de modèles via Hugging Face ou les pourboires volontaires (Tip Jar) via Google Play, les conditions respectives de ces prestataires s'appliquent en complément. Pour WebDAV, une vérification stricte des certificats TLS s'applique aux serveurs publics ; les certificats auto-signés ne sont acceptés que sur les réseaux locaux ou après opt-in explicite, sous ta propre responsabilité. Le développeur ne répond pas de la disponibilité, de la configuration ni des services de tiers ou de serveurs personnels.</p>
 
         <h2 id="fr-t5">5. Exclusion de garantie &amp; limitation de responsabilité (art. 100 CO)</h2>
         <p>L'application est fournie « en l'état » (« as is »). Dans la mesure permise par la loi, toute responsabilité pour dommages directs ou indirects, dommages consécutifs, manque à gagner ou perte de données est exclue. <strong>Conformément à l'art. 100 du Code suisse des obligations (CO), la responsabilité du développeur est limitée au dol et à la négligence grave.</strong> Les dispositions légales impératives demeurent réservées.</p>
@@ -123,17 +125,19 @@
         <p>Le <strong>droit matériel suisse</strong> s'applique exclusivement, à l'exclusion des règles de conflit de lois. Nous pouvons adapter les présentes conditions lorsque l'application ou les exigences légales évoluent ; la version actuelle est toujours disponible sur <a href="https://curavaultapp.github.io/terms.html">https://curavaultapp.github.io/terms.html</a>.</p>
 
         <h2 id="fr-imp">7. Mentions légales (Impressum)</h2>
-        <p><strong>Responsable :</strong> CuraVault / Contact projet Suisse<br>
-        <strong>E-mail :</strong> <a href="mailto:curavault.app@proton.me">curavault.app@proton.me</a><br>
+        <p><strong>Responsable (conformément à l'art. 3 al. 1 let. s LCD) :</strong><br>
+        Jürg Geissbühler<br>
+        Solechtweg 3<br>
+        3317 Limpach, Suisse<br>
+        <strong>E-mail (support) :</strong> <a href="mailto:curavault.app@proton.me">curavault.app@proton.me</a><br>
         <strong>Site web :</strong> <a href="https://curavaultapp.github.io/">https://curavaultapp.github.io/</a></p>
-        <!-- TODO: En cas de monétisation commerciale, compléter ici le nom complet / raison sociale et l'adresse postale en Suisse conformément à l'art. 3 al. 1 let. s LCD. -->
       </article>
 
       <!-- ===================================================== ITALIANO -->
       <article data-lang-block="it" lang="it" data-title="Termini d'uso &amp; Colophon – CuraVault">
         <header class="legal-head">
           <h1>Termini d'uso &amp; Colophon</h1>
-          <p class="meta">App «CuraVault» – Android (iOS previsto) e sito curavaultapp.github.io · Versione del 24 novembre 2026</p>
+          <p class="meta">App «CuraVault» (v1.0.5) – Android (iOS previsto) e sito curavaultapp.github.io · Versione del 15 dicembre 2026</p>
         </header>
 
         <div class="callout">
@@ -141,17 +145,17 @@
         </div>
 
         <h2 id="it-t1">1. Ambito di applicazione &amp; natura dell'app</h2>
-        <p>I presenti termini disciplinano l'uso dell'applicazione mobile <strong>CuraVault</strong> e del relativo sito web. CuraVault è uno strumento software locale per l'organizzazione privata di ricevute, documenti e panoramiche finanziarie. Lo sviluppatore non offre account cloud, consulenza fiscale o fiduciaria né servizi bancari.</p>
+        <p>I presenti termini disciplinano l'uso dell'applicazione mobile <strong>CuraVault</strong> e del relativo sito web. CuraVault è uno strumento software locale per l'organizzazione privata di ricevute, documenti e panoramiche finanziarie opzionali. Lo sviluppatore non offre account cloud, consulenza fiscale o fiduciaria né servizi bancari.</p>
 
-        <h2 id="it-t2">2. Responsabilità per backup, PIN &amp; password</h2>
-        <p>Poiché CuraVault opera secondo il principio «offline-first» con crittografia locale AES-256, lo sviluppatore non ha accesso ai tuoi dati, chiavi, PIN o password. <strong>Il recupero di dati persi o credenziali dimenticate da parte dello sviluppatore è tecnicamente impossibile.</strong></p>
-        <p>Sei l'unico responsabile di effettuare backup regolari (ad es. backup locale crittografato, esportazione sul proprio NAS tramite SMB/WebDAV o sincronizzazione sul proprio cloud) e di custodire in modo sicuro PIN o password.</p>
+        <h2 id="it-t2">2. Responsabilità per backup, sicurezza, PIN &amp; password</h2>
+        <p>CuraVault opera secondo il principio «offline-first» senza server dello sviluppatore. Le credenziali (ad es. password NAS/WebDAV/FTPES), i token OAuth e l'hash del PIN di blocco sono archiviati esclusivamente in forma crittografata nel keystore hardware del dispositivo e non vengono mai esportati in SQLite né nei backup. Inoltre, il <strong>blocco app fail-closed</strong>, il <strong>Privacy-Curtain</strong> automatico nel selettore delle app e i log di release silenziati proteggono la tua riservatezza sul dispositivo. <strong>Il recupero di dati persi, PIN dimenticati o password di backup dimenticate da parte dello sviluppatore è tecnicamente impossibile.</strong></p>
+        <p>Per i backup completi puoi scegliere tra archivi protetti da password e <strong>crittografati AES-256-GCM</strong> (<code>.cvbackup</code>, derivazione chiave PBKDF2-HMAC-SHA256) oppure archivi ZIP standard non crittografati (<code>.zip</code>). L'export di emergenza aperto (così come lo ZIP fiscale) è volutamente un <strong>file ZIP standard non crittografato</strong> per garantire un accesso duraturo in caso di emergenza senza app. I file temporanei di esportazione vengono eliminati automaticamente subito dopo l'esportazione e all'avvio dell'app. Sei l'unico responsabile di effettuare backup regolari nonché di custodire in modo sicuro il PIN, le password <code>.cvbackup</code> e, in particolare, i backup <code>.zip</code> non crittografati e gli export di emergenza.</p>
 
         <h2 id="it-t3">3. Riconoscimento automatico (OCR, QR svizzero, IA locale) senza garanzia</h2>
-        <p>I dati estratti automaticamente tramite OCR sul dispositivo, QR-fatture svizzere, importazione di estratti conto o IA locale opzionale (beta) servono esclusivamente come <strong>ausilio</strong> senza garanzia di completezza o correttezza. <strong>Fa sempre fede il documento originale o l'estratto conto ufficiale.</strong> Importi, date e categorie vanno verificati autonomamente prima di pagamenti, richieste di garanzia o dichiarazioni fiscali. Restano fermi gli obblighi legali di conservazione.</p>
+        <p>I dati estratti automaticamente tramite OCR sul dispositivo, QR-fatture svizzere, importazione di estratti conto (CSV, CAMT.053, PDF) o IA locale opzionale (beta), così come i tassi di cambio indicativi offline, servono esclusivamente come <strong>ausilio</strong> senza garanzia di completezza, aggiornamento o correttezza. <strong>Fa sempre fede il documento originale o l'estratto conto ufficiale.</strong> Importi, date e categorie vanno verificati autonomamente prima di pagamenti, richieste di garanzia o dichiarazioni fiscali. Restano fermi gli obblighi legali di conservazione.</p>
 
-        <h2 id="it-t4">4. Servizi di terze parti opzionali</h2>
-        <p>Se utilizzi funzioni opzionali come la sincronizzazione con Google Drive, Microsoft OneDrive, un proprio server NAS/WebDAV, il download di modelli tramite Hugging Face o mance volontarie tramite Google Play, si applicano inoltre le condizioni dei rispettivi fornitori. Lo sviluppatore non risponde della disponibilità né dei servizi di terzi.</p>
+        <h2 id="it-t4">4. Servizi di terze parti opzionali &amp; connessioni di sincronizzazione</h2>
+        <p>Se utilizzi funzioni opzionali come la sincronizzazione o il salvataggio con Google Drive, Microsoft OneDrive o un proprio server NAS (tramite SMB, <strong>WebDAV-TLS</strong> o <strong>FTPES</strong> – TLS esplicito porta 21 / FTPS implicito porta 990; nessun FTP in chiaro), il download di modelli tramite Hugging Face o mance volontarie (Tip Jar) tramite Google Play, si applicano inoltre le condizioni dei rispettivi fornitori. Per WebDAV vige una verifica rigorosa dei certificati TLS sui server pubblici; i certificati autofirmati sono accettati solo su reti locali o con opt-in esplicito, sotto la tua responsabilità. Lo sviluppatore non risponde della disponibilità, configurazione né dei servizi di terzi o server personali.</p>
 
         <h2 id="it-t5">5. Garanzia &amp; limitazione di responsabilità (art. 100 CO)</h2>
         <p>L'app viene fornita «così com'è» («as is»). Nei limiti consentiti dalla legge, è esclusa ogni responsabilità per danni diretti o indiretti, danni conseguenti, mancato guadagno o perdita di dati. <strong>Ai sensi dell'art. 100 del Codice svizzero delle obbligazioni (CO), la responsabilità dello sviluppatore è limitata al dolo e alla colpa grave.</strong> Restano salve le disposizioni legali imperative.</p>
@@ -160,17 +164,19 @@
         <p>Si applica esclusivamente il <strong>diritto materiale svizzero</strong> con esclusione delle norme di conflitto. Possiamo aggiornare i presenti termini in caso di evoluzione dell'app o dei requisiti legali; la versione vigente è sempre consultabile su <a href="https://curavaultapp.github.io/terms.html">https://curavaultapp.github.io/terms.html</a>.</p>
 
         <h2 id="it-imp">7. Colophon (Impressum)</h2>
-        <p><strong>Responsabile:</strong> CuraVault / Contatto progetto Svizzera<br>
-        <strong>E-mail:</strong> <a href="mailto:curavault.app@proton.me">curavault.app@proton.me</a><br>
+        <p><strong>Responsabile (ai sensi dell'art. 3 cpv. 1 lett. s LCSI):</strong><br>
+        Jürg Geissbühler<br>
+        Solechtweg 3<br>
+        3317 Limpach, Svizzera<br>
+        <strong>E-mail (supporto):</strong> <a href="mailto:curavault.app@proton.me">curavault.app@proton.me</a><br>
         <strong>Sito web:</strong> <a href="https://curavaultapp.github.io/">https://curavaultapp.github.io/</a></p>
-        <!-- TODO: In caso di monetizzazione commerciale, aggiungere qui nome completo / ditta e indirizzo postale in Svizzera ai sensi dell'art. 3 cpv. 1 lett. s LCSI. -->
       </article>
 
       <!-- ===================================================== ENGLISH -->
       <article data-lang-block="en" lang="en" data-title="Terms of Use &amp; Legal Notice – CuraVault">
         <header class="legal-head">
           <h1>Terms of Use &amp; Legal Notice</h1>
-          <p class="meta">“CuraVault” app – Android (iOS planned) and website curavaultapp.github.io · Last updated: 24 November 2026</p>
+          <p class="meta">“CuraVault” app (v1.0.5) – Android (iOS planned) and website curavaultapp.github.io · Last updated: 15 December 2026</p>
         </header>
 
         <div class="callout">
@@ -178,17 +184,17 @@
         </div>
 
         <h2 id="en-t1">1. Scope &amp; nature of the app</h2>
-        <p>These Terms of Use govern your use of the <strong>CuraVault</strong> mobile app and its website. CuraVault is a local software tool for privately organising receipts, documents and financial overviews. The developer provides no cloud accounts, no tax or fiduciary advice, and no banking services.</p>
+        <p>These Terms of Use govern your use of the <strong>CuraVault</strong> mobile app and its website. CuraVault is a local software tool for privately organising receipts, documents and optional financial overviews. The developer provides no cloud accounts, no tax or fiduciary advice, and no banking services.</p>
 
-        <h2 id="en-t2">2. Responsibility for backups, PIN &amp; password</h2>
-        <p>Because CuraVault is built offline-first and encrypts your data locally with AES-256, the developer has no access to your data, encryption keys, PIN or password. <strong>Recovery of lost data or forgotten credentials by the developer is technically impossible.</strong></p>
-        <p>You are solely responsible for creating regular backups (e.g. local encrypted backup, export to your own NAS via SMB/WebDAV or syncing to your own cloud) and for keeping your PIN or password safe.</p>
+        <h2 id="en-t2">2. Responsibility for backups, security, PIN &amp; password</h2>
+        <p>CuraVault is built offline-first without developer servers. Credentials (such as NAS/WebDAV/FTPES passwords), OAuth tokens and the app-lock PIN hash are stored exclusively encrypted in the device hardware keystore and are never exported to SQLite or backups. On-device privacy is further protected by the local <strong>fail-closed app lock</strong>, the automatic <strong>privacy curtain</strong> in the app switcher, and silenced release logs. <strong>Recovery of lost data, forgotten PINs or forgotten backup passwords by the developer is technically impossible.</strong></p>
+        <p>For full backups, you can choose between password-protected <strong>AES-256-GCM encrypted</strong> archives (<code>.cvbackup</code>, PBKDF2-HMAC-SHA256 key derivation) or unencrypted standard ZIP archives (<code>.zip</code>). The open emergency export (as well as the tax ZIP export) is intentionally created as an <strong>unencrypted standard ZIP file</strong> to ensure long-term emergency access without the app. Temporary export files are automatically cleaned up immediately after export and on app startup. You are solely responsible for creating regular backups and for keeping your PIN, <code>.cvbackup</code> passwords, and especially unencrypted <code>.zip</code> backups and emergency exports safe.</p>
 
         <h2 id="en-t3">3. Automatic recognition (OCR, Swiss QR, local AI) without warranty</h2>
-        <p>Data automatically extracted via on-device OCR, Swiss QR bills, bank statement imports or the optional local AI (beta) is provided purely as an <strong>aid</strong> without any warranty as to completeness or accuracy. <strong>The original receipt or official bank statement always remains authoritative.</strong> You must independently verify amounts, dates and categories before making payments, warranty claims or tax filings. Statutory retention obligations remain unaffected.</p>
+        <p>Data automatically extracted via on-device OCR, Swiss QR bills, bank statement imports (CSV, CAMT.053, PDF) or the optional local AI (beta), as well as offline reference exchange rates, is provided purely as an <strong>aid</strong> without any warranty as to completeness, up-to-dateness or accuracy. <strong>The original receipt or official bank statement always remains authoritative.</strong> You must independently verify amounts, dates and categories before making payments, warranty claims or tax filings. Statutory retention obligations remain unaffected.</p>
 
-        <h2 id="en-t4">4. Optional third-party services</h2>
-        <p>If you use optional features such as syncing with Google Drive, Microsoft OneDrive, your own NAS/WebDAV server, downloading models via Hugging Face or leaving voluntary tips via Google Play, the respective terms of those providers apply in addition. The developer is not liable for the availability or services of third parties.</p>
+        <h2 id="en-t4">4. Optional third-party services &amp; sync connections</h2>
+        <p>If you use optional features such as syncing or saving backups to Google Drive, Microsoft OneDrive or your own NAS/server (via SMB, <strong>WebDAV-TLS</strong> or <strong>FTPES</strong> – explicit TLS port 21 / implicit FTPS port 990; no plaintext FTP), downloading models via Hugging Face or leaving voluntary tips (Tip Jar) via Google Play, the respective terms of those providers apply in addition. For WebDAV, strict TLS certificate validation applies to public servers; self-signed certificates are accepted only for local networks or via explicit opt-in at your own responsibility. The developer is not liable for the availability, configuration or services of third parties or personal servers.</p>
 
         <h2 id="en-t5">5. Warranty &amp; limitation of liability (Art. 100 Swiss CO)</h2>
         <p>The app is provided “as is”. To the extent permitted by law, any liability for direct or indirect damages, consequential damages, lost profits or data loss is excluded. <strong>Under Art. 100 of the Swiss Code of Obligations (CO), the developer's liability is limited to unlawful intent and gross negligence.</strong> Mandatory statutory liability remains reserved.</p>
@@ -197,10 +203,12 @@
         <p>Substantive <strong>Swiss law</strong> applies exclusively, excluding conflict-of-law rules. We may update these Terms of Use as the app or legal requirements evolve; the current version is always available at <a href="https://curavaultapp.github.io/terms.html">https://curavaultapp.github.io/terms.html</a>.</p>
 
         <h2 id="en-imp">7. Legal Notice (Impressum)</h2>
-        <p><strong>Responsible:</strong> CuraVault / Project Contact Switzerland<br>
-        <strong>Email:</strong> <a href="mailto:curavault.app@proton.me">curavault.app@proton.me</a><br>
+        <p><strong>Responsible (pursuant to Art. 3(1)(s) Swiss UCA):</strong><br>
+        Jürg Geissbühler<br>
+        Solechtweg 3<br>
+        3317 Limpach, Switzerland<br>
+        <strong>Email (Support):</strong> <a href="mailto:curavault.app@proton.me">curavault.app@proton.me</a><br>
         <strong>Website:</strong> <a href="https://curavaultapp.github.io/">https://curavaultapp.github.io/</a></p>
-        <!-- TODO: Upon commercial monetisation, add full legal name / company and Swiss postal address here pursuant to Art. 3(1)(s) Swiss UCA. -->
       </article>
     </div>
   </main>
