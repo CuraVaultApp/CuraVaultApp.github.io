@@ -35,13 +35,15 @@
     "downloadUrl": "https://play.google.com/store/apps/details?id=ch.cura.cura_app",
     "installUrl": "https://play.google.com/store/apps/details?id=ch.cura.cura_app",
     "image": "https://curavaultapp.github.io/assets/og-preview.png",
-    "description": "Privater Offline-First Dokumenten-, Vertrags- & Beleg-Tresor – mit Nur-Dokumente-Modus (Finanz-/Budgetbereich komplett ausblendbar) oder voller Finanzübersicht. 10 freie Hauptwährungen (CHF, EUR, USD, GBP, CAD, AUD, SEK, NOK, DKK, PLN) mit anpassbaren Offline-Richtkursen, 4 Sprachen (DE/FR/IT/EN), PDF (inkl. Passwort-Dialog im Viewer), JPG, PNG, HEIC/HEIF, CSV & CAMT.053, FTS5-Volltextsuche, Background-Isolate-Streaming, Hardware-Keystore, Fail-Closed App-Sperre, Privacy-Curtain, optional AES-256-GCM-verschlüsselte .cvbackup-Voll-Backups, offener Notfall-Export sowie Sync über SMB, WebDAV-TLS, FTPES, Google Drive & OneDrive.",
+    "description": "Privater Offline-First Dokumenten-, Vertrags- & Beleg-Tresor – 100 % kostenlos und werbefrei (optionales freiwilliges Tip Jar via Google Play Billing). Mit Nur-Dokumente-Modus oder aufgeräumtem Finanzen-Tab in 3 Bereichen (Übersicht, Budgets & Fixkosten, Analyse) inkl. Zeitraum-Navigation, Tag-Filter & Tag-Auswertung. 10 freie Hauptwährungen (CHF, EUR, USD, GBP, CAD, AUD, SEK, NOK, DKK, PLN) mit anpassbaren Offline-Richtkursen, 4 Sprachen (DE/FR/IT/EN), PDF (inkl. Passwort-Dialog im Viewer), JPG, PNG, HEIC/HEIF, CSV & CAMT.053, lokaler OCR & Kontoauszug-Auslesung ohne Cloud-Server, FTS5-Volltextsuche, Background-Isolate-Streaming, Hardware-Keystore, Fail-Closed App-Sperre, Privacy-Curtain, optional AES-256-GCM-verschlüsselten .cvbackup-Voll-Backups, offenem Notfall-Export sowie Sync über SMB, WebDAV-TLS, FTPES, Google Drive & OneDrive.",
     "inLanguage": ["de", "fr", "it", "en"],
     "featureList": [
+      "100 % kostenlos und werbefrei – alle Funktionen frei nutzbar, optionales freiwilliges Trinkgeld (Tip Jar via Google Play Billing)",
       "Hardware-Keystore für Zugangsdaten, OAuth-Tokens & PIN-Hash (nie in SQLite oder Backups), Fail-Closed App-Sperre, Privacy-Curtain & stummgeschaltete Release-Logs",
       "Nur-Dokumente-Modus: Finanz- & Budgetbereich direkt beim Erststart oder jederzeit in den Einstellungen komplett ausblendbar",
+      "Aufgeräumter Finanzen-Tab in 3 Bereichen (Übersicht, Budgets & Fixkosten, Analyse) mit schneller Zeitraum-Navigation sowie Tag-Filter & Tag-Auswertung (z. B. Personen, Projekte, Privat/Geschäft)",
       "10 freie Hauptwährungen (CHF, EUR, USD, GBP, CAD, AUD, SEK, NOK, DKK, PLN) mit anpassbaren Offline-Richtkursen in 4 Sprachen (DE, FR, IT, EN)",
-      "Unterstützte Formate: PDF (inkl. Passwort-Dialog im Viewer), JPG, PNG, HEIC/HEIF, CSV & CAMT.053 mit SHA-256-Duplikatschutz, On-Device OCR & Swiss-QR",
+      "Unterstützte Formate: PDF (inkl. Passwort-Dialog im Viewer), JPG, PNG, HEIC/HEIF, CSV & CAMT.053 mit SHA-256-Duplikatschutz, 100 % lokaler On-Device OCR & Kontoauszug-Auslesung (jederzeit mit einem Tipp korrigierbar) sowie Swiss-QR",
       "Flüssige FTS5-Volltextsuche & Background-Isolate-Streaming für grosse Archive",
       "CH/DACH-Anbieter-Erkennung & Kreditkartenabrechnungen mit automatischem Doppelzählungs-Schutz, Saldo-Prüfung & Fixkosten-Erkennung",
       "Voll-Backups optional AES-256-GCM-verschlüsselt (.cvbackup, PBKDF2-HMAC-SHA256) oder als unverschlüsselte Standard-ZIP (.zip) plus bewusst unverschlüsselter offener Notfall-Export",
@@ -106,6 +108,30 @@
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "Nein. Die optionale On-Device-KI (z. B. Qwen 2.5) ist kein KI-Agent und besitzt weder Netzwerk-, Terminal- noch Tool-Zugriff. Nach dem einmaligen, freiwilligen Modell-Download läuft die Textverarbeitung vollständig isoliert in der lokalen Sandbox ohne ausgehende Verbindungen."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Wie ist der Finanzen-Tab aufgebaut – und wofür eignet sich die Tag-Auswertung?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Der aufgeräumte Finanzen-Tab gliedert sich in 3 Bereiche (Übersicht, Budgets & Fixkosten, Analyse) mit schneller Zeitraum-Navigation. Über Tag-Filter und Tag-Auswertung wertest du Ausgaben flexibel nach eigenen Tags aus – ideal z. B. nach Personen, Projekten oder Privat/Geschäft."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Wie laufen OCR und Kontoauszug-Auslesung ab – und was passiert bei Layout-Abweichungen?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "OCR und Kontoauszug-Auslesung laufen zu 100 % lokal auf deinem Gerät ohne Cloud-Server. Da Belege und Bankauszüge je nach Anbieter unterschiedliche Layouts haben können, lassen sich erkannte Beträge und Buchungen bei Abweichungen jederzeit mit einem Tipp direkt korrigieren."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Ist CuraVault wirklich komplett kostenlos – und wie funktioniert das Tip Jar?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ja. Alle Funktionen von CuraVault sind und bleiben zu 100 % kostenlos und werbefrei – ohne Abo oder Paywall. Wer möchte, kann die unabhängige Entwicklung optional über ein freiwilliges Trinkgeld (Tip Jar via Google Play Billing) unterstützen. Zahlungen werden ausschliesslich über Google Play Billing abgewickelt; CuraVault erhält keine Zahlungsdaten."
         }
       }
     ]
@@ -357,7 +383,7 @@
           <article class="card feature reveal">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 9h10M7 12h10M7 15h6"/></svg></div>
             <h3><span data-i18n="f4.title">PDF, HEIC/HEIF, CAMT.053 &amp; OCR</span> <span class="tag-version">v1.0.5</span></h3>
-            <p data-i18n="f4.text">Importiere PDF (inkl. Passwort-Dialog im Viewer), JPG, PNG, HEIC/HEIF sowie CSV &amp; CAMT.053 mit SHA-256-Duplikatschutz. On-Device OCR und Swiss-QR-Rechnungsscanner laufen komplett offline.</p>
+            <p data-i18n="f4.text">Importiere PDF (inkl. Passwort-Dialog im Viewer), JPG, PNG, HEIC/HEIF sowie CSV &amp; CAMT.053 mit SHA-256-Duplikatschutz. On-Device OCR, Kontoauszug-Auslesung und Swiss-QR laufen 100 % lokal ohne Cloud-Server – erkannte Beträge oder Buchungen korrigierst du bei Layout-Abweichungen jederzeit mit einem Tipp.</p>
           </article>
           <article class="card feature reveal">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"/></svg></div>
@@ -366,8 +392,8 @@
           </article>
           <article class="card feature reveal">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg></div>
-            <h3 data-i18n="f6.title">Finanzen, Kreditkarten &amp; DACH-Anbieter</h3>
-            <p data-i18n="f6.text">Optionale Bank- &amp; Kreditkartenabrechnungen (CSV, CAMT.053, PDF) mit Saldo-Prüfung, CH/DACH-Anbieter-Erkennung, Doppelzählungs-Schutz zwischen Bankkonto und Kreditkarte sowie Fixkosten-Erkennung.</p>
+            <h3><span data-i18n="f6.title">Finanzen-Tab, Tag-Auswertung &amp; DACH-Anbieter</span> <span class="tag-version">v1.0.5</span></h3>
+            <p data-i18n="f6.text">Aufgeräumter Finanzen-Tab mit 3 Bereichen (Übersicht, Budgets &amp; Fixkosten, Analyse), schneller Zeitraum-Navigation sowie Tag-Filter &amp; Tag-Auswertung (z. B. nach Personen, Projekten oder Privat/Geschäft) – plus Bank- &amp; Kreditkartenabrechnungen mit Saldo-Prüfung, CH/DACH-Anbieter-Erkennung und Doppelzählungs-Schutz.</p>
           </article>
           <article class="card feature reveal">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></div>
@@ -464,7 +490,7 @@
             <ul class="why-list">
               <li data-i18n="why2.b1">PDF (Passwort-Dialog im Viewer), JPG, PNG, HEIC/HEIF, CSV &amp; CAMT.053</li>
               <li data-i18n="why2.b2">On-Device OCR, Swiss-QR, Kundennummer-Erkennung &amp; Sammel-Bearbeitung</li>
-              <li data-i18n="why2.b3">Keine Anmeldung, kein Zwangs-Abo, keine Cloud-Speicherung</li>
+              <li data-i18n="why2.b3">100 % kostenlos &amp; werbefrei (optionales Tip Jar), keine Anmeldung, kein Abo</li>
             </ul>
           </article>
 
@@ -542,7 +568,7 @@
           </li>
           <li class="card reveal">
             <span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span>
-            <div><strong data-i18n="p3.title">Kein Tracking, keine Werbung</strong><span data-i18n="p3.text">Keine Analyse-SDKs, keine Werbe-IDs, keine Cookies – weder in der App noch auf dieser Website.</span></div>
+            <div><strong data-i18n="p3.title">100 % kostenlos, werbefrei &amp; ohne Tracking</strong><span data-i18n="p3.text">Alle Funktionen von CuraVault sind und bleiben zu 100 % kostenlos und werbefrei – ohne Analyse-SDKs, Werbe-IDs oder Cookies. Wer möchte, kann die unabhängige Entwicklung optional über ein freiwilliges Trinkgeld (Tip Jar via Google Play Billing) unterstützen.</span></div>
           </li>
           <li class="card reveal">
             <span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span>
@@ -551,7 +577,7 @@
         </ul>
 
         <div class="faq-box reveal" id="faq">
-          <h3 class="faq-heading" data-i18n="faq.title">Häufige Fragen zu Währungen, Dokumenten-Modus, Formaten, Backups &amp; Sicherheit</h3>
+          <h3 class="faq-heading" data-i18n="faq.title">Häufige Fragen zu Funktionen, Finanzen, lokaler Erkennung, Sicherheit &amp; Kosten</h3>
           <div class="faq-list">
             <details class="faq-item" open>
               <summary data-i18n="faq1.q">Welche Währungen und Sprachen unterstützt CuraVault?</summary>
@@ -576,6 +602,18 @@
             <details class="faq-item">
               <summary data-i18n="faq6.q">Kann die optionale lokale KI (z. B. Qwen 2.5) nach Hause telefonieren?</summary>
               <p data-i18n="faq6.a">Nein. Das On-Device-Sprachmodell ist kein KI-Agent und besitzt weder Netzwerk-, Terminal- noch Tool-Zugriff. Nach dem optionalen, einmaligen Modell-Download läuft die Textverarbeitung vollständig isoliert in der lokalen App-Sandbox ohne ausgehende Verbindungen – ein „Nach-Hause-Telefonieren“ ist technisch ausgeschlossen.</p>
+            </details>
+            <details class="faq-item">
+              <summary data-i18n="faq7.q">Wie ist der Finanzen-Tab aufgebaut – und wofür eignet sich die Tag-Auswertung?</summary>
+              <p data-i18n="faq7.a">Der aufgeräumte Finanzen-Tab gliedert sich in 3 Bereiche (Übersicht, Budgets &amp; Fixkosten, Analyse) mit schneller Zeitraum-Navigation. Über Tag-Filter und Tag-Auswertung wertest du Ausgaben flexibel nach eigenen Tags aus – ideal z. B. nach Personen, Projekten oder Privat/Geschäft.</p>
+            </details>
+            <details class="faq-item">
+              <summary data-i18n="faq8.q">Wie laufen OCR und Kontoauszug-Auslesung ab – und was passiert bei Layout-Abweichungen?</summary>
+              <p data-i18n="faq8.a">OCR und Kontoauszug-Auslesung laufen zu 100 % lokal auf deinem Gerät ohne Cloud-Server. Da Belege und Bankauszüge je nach Anbieter unterschiedliche Layouts haben können, lassen sich erkannte Beträge und Buchungen bei Abweichungen jederzeit mit einem Tipp direkt korrigieren.</p>
+            </details>
+            <details class="faq-item">
+              <summary data-i18n="faq9.q">Ist CuraVault wirklich komplett kostenlos – und wie funktioniert das Tip Jar?</summary>
+              <p data-i18n="faq9.a">Ja. Alle Funktionen von CuraVault sind und bleiben zu 100 % kostenlos und werbefrei – ohne Abo oder Paywall. Wer möchte, kann die unabhängige Entwicklung optional über ein freiwilliges Trinkgeld (Tip Jar via Google Play Billing) unterstützen. Zahlungen werden ausschliesslich über Google Play Billing abgewickelt; CuraVault erhält keine Zahlungsdaten.</p>
             </details>
           </div>
         </div>
