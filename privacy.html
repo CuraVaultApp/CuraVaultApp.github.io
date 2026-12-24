@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Datenschutzerklärung – CuraVault</title>
-  <meta name="description" content="Datenschutzerklärung der App CuraVault (v1.0.7): Offline-First, Hardware-Keystore, optional AES-256-GCM-verschlüsselte Voll-Backups (.cvbackup), SFTP/FTPES/WebDAV-TLS, kein Tracking, keine Server. Privacy Policy in DE, FR, IT, EN.">
+  <meta name="description" content="Datenschutzerklärung der App CuraVault (v1.0.8): Offline-First, Hardware-Keystore, optional AES-256-GCM-verschlüsselte Voll-Backups (.cvbackup), SFTP/FTPES/WebDAV-TLS, kein Tracking, keine Server. Privacy Policy in DE, FR, IT, EN.">
   <meta name="theme-color" content="#0B1120">
   <meta name="color-scheme" content="dark">
   <meta name="referrer" content="no-referrer">
@@ -26,14 +26,14 @@
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "name": "CuraVault",
-    "softwareVersion": "1.0.7",
+    "softwareVersion": "1.0.8",
     "operatingSystem": "Android",
     "applicationCategory": "FinanceApplication",
     "url": "https://curavaultapp.github.io/",
     "downloadUrl": "https://play.google.com/store/apps/details?id=ch.cura.cura_app",
     "installUrl": "https://play.google.com/store/apps/details?id=ch.cura.cura_app",
     "image": "https://curavaultapp.github.io/assets/screenshots/de/01-cockpit.jpg",
-    "description": "Privater Offline-First Dokumenten- und Finanztresor mit Geräte-Hardware-Keystore, optional AES-256-GCM-verschlüsselten Voll-Backups (.cvbackup), offenem Notfall-Export, Nur-Dokumente-Modus, 10 freien Hauptwährungen mit Offline-Richtkursen, On-Device-OCR mit Zeilenrekonstruktion, lokalem Absender-Gedächtnis, Klärungs-Ansicht, FTS5-Volltextsuche und Swiss-QR.",
+    "description": "Privater Offline-First Dokumenten- und Finanztresor mit Geräte-Hardware-Keystore, optional AES-256-GCM-verschlüsselten Voll-Backups (.cvbackup), offenem Notfall-Export, Nur-Dokumente-Modus, 10 freien Hauptwährungen mit Offline-Richtkursen, On-Device-OCR mit Zeilenrekonstruktion, lokalem Absender-Gedächtnis, Klärungs-Ansicht, FTS5-Volltextsuche, Swiss-QR, EPC-QR/GiroCode, E-Rechnungen (ZUGFeRD, Factur-X, UBL 2.1/Peppol, FatturaPA-XML), RKSV/pagoPA sowie PDF/CSV/CAMT.053/OFX/QFX.",
     "inLanguage": ["de", "fr", "it", "en"]
   }
   </script>
@@ -76,7 +76,7 @@
       <article data-lang-block="de" lang="de" class="active" data-title="Datenschutzerklärung – CuraVault">
         <header class="legal-head">
           <h1>Datenschutzerklärung</h1>
-          <p class="meta">App „CuraVault“ (v1.0.7) – Android (iOS geplant) und Website curavaultapp.github.io · Stand: 22. Dezember 2026</p>
+          <p class="meta">App „CuraVault“ (v1.0.8) – Android (iOS geplant) und Website curavaultapp.github.io · Stand: 24. Dezember 2026</p>
         </header>
 
         <div class="callout">
@@ -108,9 +108,9 @@
         <h2 id="de-2">2. Offline-First, lokale Speicherung &amp; Verschlüsselung</h2>
         <p>CuraVault funktioniert ohne Benutzerkonto und ohne Internetverbindung. Sämtliche Inhalte, die du in der App erfasst oder importierst, werden ausschliesslich lokal im privaten, vom Betriebssystem geschützten App-Speicher auf deinem Gerät abgelegt (zusätzlich geschützt durch die Geräteverschlüsselung des Betriebssystems), insbesondere:</p>
         <ul>
-          <li>gescannte oder importierte Belege, Rechnungen, Verträge und Dokumente (PDF, JPG, PNG, HEIC/HEIF),</li>
-          <li>per On-Device-OCR erkannte Texte (inkl. lokaler FTS5-Volltextsuche) und Swiss-QR-Rechnungsdaten,</li>
-          <li>importierte Kontoauszüge (CSV, CAMT.053, PDF), Buchungen, Kategorien, Budgets, Offline-Richtkurse und das lokale Absender-Gedächtnis (inkl. gelernter Korrekturen &amp; IBAN),</li>
+          <li>gescannte oder importierte Belege, Rechnungen, Verträge und Dokumente (PDF, XML-E-Rechnungen wie ZUGFeRD/Factur-X/UBL 2.1/Peppol/FatturaPA, JPG, PNG, HEIC/HEIF),</li>
+          <li>per On-Device-OCR erkannte Texte (inkl. lokaler FTS5-Volltextsuche) sowie QR- und E-Rechnungsdaten (Swiss-QR, EPC-QR/GiroCode, RKSV, pagoPA),</li>
+          <li>importierte Kontoauszüge (CSV, CAMT.053, OFX/QFX v1 &amp; v2, PDF), Buchungen (inkl. wiederkehrender Fixkosten, Einnahmen &amp; Überträge), Kategorien, Budgets, Offline-Richtkurse und das lokale Absender-Gedächtnis (inkl. gelernter Korrekturen &amp; IBAN),</li>
           <li>die lokale SQLite-Datenbank und deine App-Einstellungen.</li>
         </ul>
         <h3>Klare Abgrenzung der Verschlüsselung</h3>
@@ -124,9 +124,9 @@
         <h2 id="de-3">3. Berechtigungen</h2>
         <p>CuraVault fragt nur Berechtigungen an, die für die jeweilige Funktion nötig sind. Du kannst sie jederzeit in den Systemeinstellungen widerrufen.</p>
         <ul>
-          <li><strong>Kamera:</strong> zum Scannen von Belegen, Dokumenten und Swiss-QR-Rechnungen. Die Bilder werden nur lokal verarbeitet und gespeichert.</li>
+          <li><strong>Kamera:</strong> zum Scannen von Belegen, Dokumenten und QR-Rechnungen bzw. Kassenbons (Swiss-QR, EPC-QR/GiroCode, RKSV, pagoPA). Die Bilder werden nur lokal verarbeitet und gespeichert.</li>
           <li><strong>Biometrie (Fingerabdruck / Gesichtserkennung):</strong> für die lokale Fail-Closed App-Sperre. Die Prüfung erfolgt durch das Betriebssystem; CuraVault erhält und speichert keine biometrischen Daten.</li>
-          <li><strong>Lokaler Dateizugriff:</strong> für den Import von PDF-, JPG-, PNG-, HEIC/HEIF-, CSV- und CAMT.053-Dateien sowie für das Erstellen von Voll-Backups (optional AES-256-GCM-verschlüsselt als <code>.cvbackup</code> oder unverschlüsselt als <code>.zip</code>) und offenen Exporten (Steuer-ZIP, unverschlüsselter Notfall-Export) an einem von dir gewählten Speicherort.</li>
+          <li><strong>Lokaler Dateizugriff:</strong> für den Import von PDF-, XML- (E-Rechnungen), JPG-, PNG-, HEIC/HEIF-, CSV-, CAMT.053- sowie OFX-/QFX-Dateien sowie für das Erstellen von Voll-Backups (optional AES-256-GCM-verschlüsselt als <code>.cvbackup</code> oder unverschlüsselt als <code>.zip</code>) und offenen Exporten (Steuer-ZIP, unverschlüsselter Notfall-Export) an einem von dir gewählten Speicherort.</li>
         </ul>
 
         <h2 id="de-4">4. Optionale Netzwerkzugriffe &amp; Transportsicherheit</h2>
@@ -185,7 +185,7 @@
       <article data-lang-block="fr" lang="fr" data-title="Politique de confidentialité – CuraVault">
         <header class="legal-head">
           <h1>Politique de confidentialité</h1>
-          <p class="meta">Application « CuraVault » (v1.0.7) – Android (iOS prévu) et site curavaultapp.github.io · Version du 22 décembre 2026</p>
+          <p class="meta">Application « CuraVault » (v1.0.8) – Android (iOS prévu) et site curavaultapp.github.io · Version du 24 décembre 2026</p>
         </header>
 
         <div class="callout">
@@ -217,9 +217,9 @@
         <h2 id="fr-2">2. Offline-first, stockage local &amp; chiffrement</h2>
         <p>CuraVault fonctionne sans compte utilisateur et sans connexion Internet. Tous les contenus que tu saisis ou importes dans l'application sont stockés exclusivement en local dans l'espace privé de l'application protégé par le système d'exploitation (et par le chiffrement de l'appareil), notamment :</p>
         <ul>
-          <li>justificatifs, factures, contrats et documents numérisés ou importés (PDF, JPG, PNG, HEIC/HEIF),</li>
-          <li>textes reconnus par OCR sur l'appareil (y compris l'index de recherche plein texte FTS5) et données de QR-factures suisses,</li>
-          <li>relevés bancaires importés (CSV, CAMT.053, PDF), transactions, catégories, budgets, taux indicatifs hors ligne et mémoire locale des expéditeurs (y compris corrections apprises &amp; IBAN),</li>
+          <li>justificatifs, factures, contrats et documents numérisés ou importés (PDF, e-factures XML telles que ZUGFeRD/Factur-X/UBL 2.1/Peppol/FatturaPA, JPG, PNG, HEIC/HEIF),</li>
+          <li>textes reconnus par OCR sur l'appareil (y compris l'index de recherche plein texte FTS5) ainsi que données QR et d'e-factures (QR suisse, EPC-QR/GiroCode, RKSV, pagoPA),</li>
+          <li>relevés bancaires importés (CSV, CAMT.053, OFX/QFX v1 &amp; v2, PDF), transactions (y compris frais fixes, revenus &amp; virements récurrents), catégories, budgets, taux indicatifs hors ligne et mémoire locale des expéditeurs (y compris corrections apprises &amp; IBAN),</li>
           <li>la base de données SQLite locale et tes réglages.</li>
         </ul>
         <h3>Délimitation claire du chiffrement</h3>
@@ -233,9 +233,9 @@
         <h2 id="fr-3">3. Autorisations</h2>
         <p>CuraVault ne demande que les autorisations nécessaires à chaque fonction. Tu peux les révoquer à tout moment dans les réglages du système.</p>
         <ul>
-          <li><strong>Caméra :</strong> pour numériser justificatifs, documents et QR-factures suisses. Les images sont traitées et stockées uniquement en local.</li>
+          <li><strong>Caméra :</strong> pour numériser justificatifs, documents et QR-factures ou tickets (QR suisse, EPC-QR/GiroCode, RKSV, pagoPA). Les images sont traitées et stockées uniquement en local.</li>
           <li><strong>Biométrie (empreinte digitale / reconnaissance faciale) :</strong> pour le verrouillage local fail-closed de l'application. La vérification est effectuée par le système d'exploitation ; CuraVault ne reçoit ni ne stocke aucune donnée biométrique.</li>
-          <li><strong>Accès local aux fichiers :</strong> pour importer des fichiers PDF, JPG, PNG, HEIC/HEIF, CSV et CAMT.053 ainsi que pour créer des sauvegardes complètes (chiffrées AES-256-GCM en <code>.cvbackup</code> en option ou non chiffrées en <code>.zip</code>) et des exports ouverts (ZIP fiscal, export d'urgence non chiffré) à l'emplacement de ton choix.</li>
+          <li><strong>Accès local aux fichiers :</strong> pour importer des fichiers PDF, XML (e-factures), JPG, PNG, HEIC/HEIF, CSV, CAMT.053 ainsi que OFX/QFX et pour créer des sauvegardes complètes (chiffrées AES-256-GCM en <code>.cvbackup</code> en option ou non chiffrées en <code>.zip</code>) et des exports ouverts (ZIP fiscal, export d'urgence non chiffré) à l'emplacement de ton choix.</li>
         </ul>
 
         <h2 id="fr-4">4. Accès réseau optionnels &amp; sécurité du transport</h2>
@@ -294,7 +294,7 @@
       <article data-lang-block="it" lang="it" data-title="Informativa sulla privacy – CuraVault">
         <header class="legal-head">
           <h1>Informativa sulla privacy</h1>
-          <p class="meta">App «CuraVault» (v1.0.7) – Android (iOS previsto) e sito curavaultapp.github.io · Versione del 22 dicembre 2026</p>
+          <p class="meta">App «CuraVault» (v1.0.8) – Android (iOS previsto) e sito curavaultapp.github.io · Versione del 24 dicembre 2026</p>
         </header>
 
         <div class="callout">
@@ -326,9 +326,9 @@
         <h2 id="it-2">2. Offline-first, archiviazione locale &amp; crittografia</h2>
         <p>CuraVault funziona senza account utente e senza connessione Internet. Tutti i contenuti che inserisci o importi nell'app vengono salvati esclusivamente in locale nello spazio privato dell'app protetto dal sistema operativo (e ulteriormente protetto dalla crittografia del dispositivo), in particolare:</p>
         <ul>
-          <li>ricevute, fatture, contratti e documenti scansionati o importati (PDF, JPG, PNG, HEIC/HEIF),</li>
-          <li>testi riconosciuti tramite OCR sul dispositivo (incluso l'indice di ricerca full-text FTS5) e dati delle QR-fatture svizzere,</li>
-          <li>estratti conto importati (CSV, CAMT.053, PDF), movimenti, categorie, budget, tassi indicativi offline e memoria locale dei mittenti (incluse correzioni apprese &amp; IBAN),</li>
+          <li>ricevute, fatture, contratti e documenti scansionati o importati (PDF, fatture elettroniche XML come ZUGFeRD/Factur-X/UBL 2.1/Peppol/FatturaPA, JPG, PNG, HEIC/HEIF),</li>
+          <li>testi riconosciuti tramite OCR sul dispositivo (incluso l'indice di ricerca full-text FTS5) nonché dati QR e di fatture elettroniche (QR svizzero, EPC-QR/GiroCode, RKSV, pagoPA),</li>
+          <li>estratti conto importati (CSV, CAMT.053, OFX/QFX v1 &amp; v2, PDF), movimenti (inclusi costi fissi, entrate &amp; trasferimenti ricorrenti), categorie, budget, tassi indicativi offline e memoria locale dei mittenti (incluse correzioni apprese &amp; IBAN),</li>
           <li>il database SQLite locale e le impostazioni dell'app.</li>
         </ul>
         <h3>Chiara distinzione della crittografia</h3>
@@ -342,9 +342,9 @@
         <h2 id="it-3">3. Autorizzazioni</h2>
         <p>CuraVault richiede solo le autorizzazioni necessarie per ciascuna funzione. Puoi revocarle in qualsiasi momento nelle impostazioni di sistema.</p>
         <ul>
-          <li><strong>Fotocamera:</strong> per scansionare ricevute, documenti e QR-fatture svizzere. Le immagini vengono elaborate e salvate solo in locale.</li>
+          <li><strong>Fotocamera:</strong> per scansionare ricevute, documenti e codici QR di fatture o scontrini (QR svizzero, EPC-QR/GiroCode, RKSV, pagoPA). Le immagini vengono elaborate e salvate solo in locale.</li>
           <li><strong>Biometria (impronta digitale / riconoscimento facciale):</strong> per il blocco locale fail-closed dell'app. La verifica è effettuata dal sistema operativo; CuraVault non riceve né salva dati biometrici.</li>
-          <li><strong>Accesso locale ai file:</strong> per importare file PDF, JPG, PNG, HEIC/HEIF, CSV e CAMT.053 nonché per creare backup completi (opzionalmente crittografati AES-256-GCM come <code>.cvbackup</code> oppure non crittografati come <code>.zip</code>) ed esportazioni aperte (ZIP fiscale, export di emergenza non crittografato) nella posizione da te scelta.</li>
+          <li><strong>Accesso locale ai file:</strong> per importare file PDF, XML (fatture elettroniche), JPG, PNG, HEIC/HEIF, CSV, CAMT.053 e OFX/QFX nonché per creare backup completi (opzionalmente crittografati AES-256-GCM come <code>.cvbackup</code> oppure non crittografati come <code>.zip</code>) ed esportazioni aperte (ZIP fiscale, export di emergenza non crittografato) nella posizione da te scelta.</li>
         </ul>
 
         <h2 id="it-4">4. Accessi di rete opzionali &amp; sicurezza del trasporto</h2>
@@ -403,7 +403,7 @@
       <article data-lang-block="en" lang="en" data-title="Privacy Policy – CuraVault">
         <header class="legal-head">
           <h1>Privacy Policy</h1>
-          <p class="meta">“CuraVault” app (v1.0.7) – Android (iOS planned) and website curavaultapp.github.io · Last updated: 22 December 2026</p>
+          <p class="meta">“CuraVault” app (v1.0.8) – Android (iOS planned) and website curavaultapp.github.io · Last updated: 24 December 2026</p>
         </header>
 
         <div class="callout">
@@ -435,9 +435,9 @@
         <h2 id="en-2">2. Offline-first, local storage &amp; encryption</h2>
         <p>CuraVault works without a user account and without an internet connection. All content you capture or import in the app is stored exclusively locally in the private app storage protected by the operating system (and protected by device-level encryption), in particular:</p>
         <ul>
-          <li>scanned or imported receipts, bills, contracts and documents (PDF, JPG, PNG, HEIC/HEIF),</li>
-          <li>text recognised by on-device OCR (including the local FTS5 full-text search index) and Swiss QR bill data,</li>
-          <li>imported bank statements (CSV, CAMT.053, PDF), transactions, categories, budgets, offline reference exchange rates and the local sender memory (including learned corrections &amp; IBAN),</li>
+          <li>scanned or imported receipts, bills, contracts and documents (PDF, XML e-invoices such as ZUGFeRD/Factur-X/UBL 2.1/Peppol/FatturaPA, JPG, PNG, HEIC/HEIF),</li>
+          <li>text recognised by on-device OCR (including the local FTS5 full-text search index) as well as QR and e-invoice data (Swiss QR, EPC-QR/GiroCode, RKSV, pagoPA),</li>
+          <li>imported bank statements (CSV, CAMT.053, OFX/QFX v1 &amp; v2, PDF), transactions (including recurring fixed costs, income &amp; transfers), categories, budgets, offline reference exchange rates and the local sender memory (including learned corrections &amp; IBAN),</li>
           <li>the local SQLite database and app settings.</li>
         </ul>
         <h3>Clear encryption boundaries</h3>
@@ -451,9 +451,9 @@
         <h2 id="en-3">3. Permissions</h2>
         <p>CuraVault only requests permissions required for the respective feature. You can revoke them at any time in your system settings.</p>
         <ul>
-          <li><strong>Camera:</strong> to scan receipts, documents and Swiss QR bills. Images are processed and stored locally only.</li>
+          <li><strong>Camera:</strong> to scan receipts, documents and QR bills or receipts (Swiss QR, EPC-QR/GiroCode, RKSV, pagoPA). Images are processed and stored locally only.</li>
           <li><strong>Biometrics (fingerprint / face recognition):</strong> for the local fail-closed app lock. Verification is performed by the operating system; CuraVault neither receives nor stores any biometric data.</li>
-          <li><strong>Local file access:</strong> to import PDF, JPG, PNG, HEIC/HEIF, CSV and CAMT.053 files and to create full backups (optionally AES-256-GCM encrypted as <code>.cvbackup</code> or unencrypted as <code>.zip</code>) and open exports (tax ZIP, unencrypted emergency export) at a location of your choice.</li>
+          <li><strong>Local file access:</strong> to import PDF, XML (e-invoices), JPG, PNG, HEIC/HEIF, CSV, CAMT.053 and OFX/QFX files and to create full backups (optionally AES-256-GCM encrypted as <code>.cvbackup</code> or unencrypted as <code>.zip</code>) and open exports (tax ZIP, unencrypted emergency export) at a location of your choice.</li>
         </ul>
 
         <h2 id="en-4">4. Optional network access &amp; transport security</h2>
